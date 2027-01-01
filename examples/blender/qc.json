@@ -5,12 +5,14 @@
   "frames": 12,
   "duration": 1.0,
   "video_codec": "h264",
+  "pixel_format": "yuv420p",
   "audio_codec": null,
   "bytes": 32727,
   "decoded": true,
-  "sampled": 2,
-  "min_luma": 79.71,
+  "sampled": 12,
+  "min_luma": 79.76,
   "black_samples": 0,
-  "avg_frame_change": 16.825,
-  "static_samples": 0
+  "avg_frame_change": 3.0261,
+  "static_samples": 0,
+  "large_changes": []
 }

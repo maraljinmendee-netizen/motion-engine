@@ -1,26 +1,14 @@
 {
-  "engine_version": "0.1.0",
-  "tests_passed": 7,
-  "visual_previews": 6,
+  "engine_version": "0.2.0",
+  "tests_passed": 13,
+  "visual_previews": 12,
   "preview_each_seconds": 6,
   "preview_fps": 24,
   "demo_seconds": 18,
   "demo_detected_bpm": 120.19,
   "beat_confidence": 0.845,
-  "max_planned_cut_quantization_ms": 34.7,
+  "max_planned_cut_quantization_ms": 20.767,
   "demo_audio_correlation": 0.9983948640487555,
-  "demo_decoded_aac_tail_padding_ms": 5.35,
-  "browser_desktop_style_prompt_copy_preview_playback": "passed",
-  "mobile_browser": "not visually tested",
-  "blender_adapter": "passed",
-  "fresh_account": "not tested",
-  "clean_extraction_test": "passed",
-  "clean_test_output": {
-    "width": 320,
-    "height": 568,
-    "frames": 24,
-    "duration": 2,
-    "audio_codec": "aac",
-    "black_samples": 0
-  }
+  "independent_account_test": false,
+  "whisper_weights_test": false
 }

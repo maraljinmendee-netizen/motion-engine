@@ -40,5 +40,47 @@ const STYLES = {
     "color": "#79d6cf",
     "description": "A dark celestial core surrounded by rotating turquoise-gold orbital paths and moving dust, with deep gravitational perspective.",
     "direction": "Build a single gravitational focal point, choreograph orbit and depth, and brighten only selected particle streams with musical energy."
+  },
+  "afterlight-express": {
+    "name": "Afterlight Express",
+    "category": "Cinematic / travel",
+    "color": "#ff9772",
+    "description": "A night train crosses a high trestle as the last sunlight breaks on the water.",
+    "direction": "Hold the sunset against the moving carriage. Follow the headlight, then let the bridge supports carry the beat. Use a slow push as the train departs."
+  },
+  "night-platform": {
+    "name": "Night Platform",
+    "category": "Narrative / city",
+    "color": "#7bdcdc",
+    "description": "A traveler waits under a red umbrella. A scarf flicks in the rain under amber platform lights.",
+    "direction": "Open on the skyline, move close to the traveler, and hold the wind catching the scarf. Match the warm lantern to the first headlight."
+  },
+  "prism-engine": {
+    "name": "Prism Engine",
+    "category": "Sculptural / geometric",
+    "color": "#4edec6",
+    "description": "A faceted crystal turns through a corridor of cyan and copper light.",
+    "direction": "Use deep axial perspective. Match facet rotation to changes of phrase and let bass expand the solid. Limit highlights to the rim."
+  },
+  "tidal-archive": {
+    "name": "Tidal Archive",
+    "category": "Illustration / woodcut",
+    "color": "#e86941",
+    "description": "A two-sailed boat crosses a sea of engraved lines beneath a vermilion sun.",
+    "direction": "Track the sail from left to right. Move between near waves and a wide silhouette. Hold the paper tones through the release."
+  },
+  "velvet-bloom": {
+    "name": "Velvet Bloom",
+    "category": "Generative / botanical",
+    "color": "#ff6172",
+    "description": "Filaments open in layers, revealing a bright pollen spiral against deep plum.",
+    "direction": "Start with the closed petals, drift inward as they open and resolve on the center. Use restrained diffusion and warm rim light."
+  },
+  "umbra-gate": {
+    "name": "Umbra Gate",
+    "category": "Architectural / surreal",
+    "color": "#ffa569",
+    "description": "A split basalt doorway hovers in an eclipse above a rising copper staircase.",
+    "direction": "Lock the vanishing point on the split. Push toward the gold seam as the steps advance and use the eclipse as a closing shape."
   }
 };

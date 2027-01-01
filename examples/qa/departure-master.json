@@ -1,0 +1,28 @@
+{
+  "width": 1280,
+  "height": 720,
+  "fps": "24/1",
+  "frames": 432,
+  "duration": 18.0,
+  "video_codec": "h264",
+  "pixel_format": "yuv420p",
+  "audio_codec": "aac",
+  "bytes": 19160701,
+  "audio_rate": 48000,
+  "channels": 2,
+  "av_duration_delta_ms": 0.0,
+  "av_start_time_delta_ms": 0.0,
+  "decoded": true,
+  "sampled": 432,
+  "min_luma": 20.59,
+  "black_samples": 0,
+  "avg_frame_change": 2.3882,
+  "static_samples": 0,
+  "large_changes": [
+    72,
+    215
+  ],
+  "audio_peak": 0.64847,
+  "audio_rms": 0.082758,
+  "full_scale_samples": 0
+}

@@ -1,0 +1,165 @@
+{
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "duration": 18,
+  "audio": "original-score.wav",
+  "clips": [
+    {
+      "start": 0,
+      "end": 3.0,
+      "style": "night-platform",
+      "seed": 51,
+      "cue": "The traveler waits. Find the warm window in the rain.",
+      "params": {
+        "phase": 0.3,
+        "speed": 1,
+        "reactivity": 0.75,
+        "light": 0.98
+      },
+      "camera": [
+        {
+          "time": 0,
+          "zoom": 1.04
+        },
+        {
+          "time": 3.0,
+          "zoom": 1.35,
+          "pan_x": 0.06,
+          "ease": "smooth"
+        }
+      ]
+    },
+    {
+      "start": 3.0,
+      "end": 6.208333333333333,
+      "style": "afterlight-express",
+      "seed": 52,
+      "cue": "A glowing window moves across the trestle.",
+      "params": {
+        "phase": 1.1,
+        "speed": 1.42,
+        "reactivity": 0.75,
+        "light": 0.98
+      },
+      "camera": [
+        {
+          "time": 0,
+          "zoom": 1.17
+        },
+        {
+          "time": 3.208333333333333,
+          "zoom": 1.02,
+          "pan_x": 0,
+          "ease": "smooth"
+        }
+      ]
+    },
+    {
+      "start": 5.958333333333333,
+      "end": 8.958333333333334,
+      "style": "umbra-gate",
+      "seed": 53,
+      "cue": "The sliver of light opens into a passage.",
+      "params": {
+        "phase": 0.65,
+        "speed": 1.35,
+        "reactivity": 0.75,
+        "light": 0.98
+      },
+      "camera": [
+        {
+          "time": 0,
+          "zoom": 1.02
+        },
+        {
+          "time": 3.000000000000001,
+          "zoom": 1.39,
+          "pan_x": 0,
+          "ease": "smooth"
+        }
+      ],
+      "mask": "wipe",
+      "reveal": 0.25
+    },
+    {
+      "start": 8.958333333333334,
+      "end": 12.208333333333334,
+      "style": "prism-engine",
+      "seed": 54,
+      "cue": "The passage folds into a rotating gem.",
+      "params": {
+        "phase": 0.2,
+        "speed": 1.25,
+        "reactivity": 0.75,
+        "light": 0.98
+      },
+      "camera": [
+        {
+          "time": 0,
+          "zoom": 1.24
+        },
+        {
+          "time": 3.25,
+          "zoom": 1.04,
+          "pan_x": 0,
+          "ease": "smooth"
+        }
+      ]
+    },
+    {
+      "start": 11.958333333333334,
+      "end": 15.208333333333334,
+      "style": "velvet-bloom",
+      "seed": 55,
+      "cue": "Facets turn into threads of a flower.",
+      "params": {
+        "phase": 0.4,
+        "speed": 0.95,
+        "reactivity": 0.75,
+        "light": 0.98
+      },
+      "camera": [
+        {
+          "time": 0,
+          "zoom": 1.06
+        },
+        {
+          "time": 3.25,
+          "zoom": 1.25,
+          "pan_x": 0,
+          "ease": "smooth"
+        }
+      ],
+      "mask": "iris",
+      "reveal": 0.25
+    },
+    {
+      "start": 14.958333333333334,
+      "end": 18,
+      "style": "tidal-archive",
+      "seed": 56,
+      "cue": "A new red sail finally reaches open water.",
+      "params": {
+        "phase": 1.6,
+        "speed": 1.15,
+        "reactivity": 0.75,
+        "light": 0.98
+      },
+      "camera": [
+        {
+          "time": 0,
+          "zoom": 1.25
+        },
+        {
+          "time": 3.041666666666666,
+          "zoom": 1.01,
+          "pan_x": 0,
+          "ease": "smooth"
+        }
+      ],
+      "fade_in": 0.25,
+      "fade_out": 0.375
+    }
+  ]
+}

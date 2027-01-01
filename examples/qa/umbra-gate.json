@@ -1,0 +1,18 @@
+{
+  "width": 960,
+  "height": 540,
+  "fps": "24/1",
+  "frames": 144,
+  "duration": 6.0,
+  "video_codec": "h264",
+  "pixel_format": "yuv420p",
+  "audio_codec": null,
+  "bytes": 892493,
+  "decoded": true,
+  "sampled": 144,
+  "min_luma": 68.87,
+  "black_samples": 0,
+  "avg_frame_change": 0.441,
+  "static_samples": 0,
+  "large_changes": []
+}

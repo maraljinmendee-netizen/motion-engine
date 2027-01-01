@@ -1,60 +1,60 @@
-# MOTION Engine 0.1
-MOTION is a portable, CPU-first, AI-controlled music-video production toolkit. It includes a custom Python timeline/compositor/render pipeline, six original procedural motion studies, a static gallery/prompt builder, reproducible example projects, and a test suite. It is not a full nonlinear editor GUI or a character-animation model.
+# MOTION Engine 0.2
 
-## Start from a fresh AI
-1. Extract this repository/ZIP into an available **cloud** execution environment. Read `AGENTS.md` and `docs/ENGINE.md`.
-2. Open `site/index.html` and choose one of the studies. Its six actual silent MP4s are included. Copy the generated prompt, or use `START_HERE.txt`.
-3. Paste the prompt into your tool-capable ChatGPT/Codex session. Attach this source ZIP (or GitHub URL), and attach the actual authorized song.
-4. Ask the AI to execute analysis, timeline creation, rendering and inspection. A prompt cannot grant tools, filesystem access, free compute, or a paid model.
+[Watch the visual library](https://maraljinmendee-netizen.github.io/motion-engine/site/) · [Master production prompt](START_HERE.txt) · [Source ZIP](https://github.com/maraljinmendee-netizen/motion-engine/archive/refs/heads/main.zip) · [Free-runtime notebook](MOTION.ipynb)
 
-## Cloud installation
-Tested on Linux Python 3.12.16, FFmpeg/ffprobe 7.1.6, NumPy 2.3.5 and Pillow 13.0.0. Blender 4.3.2 is optional. Install dependencies only in an authorized cloud environment.
-```bash
+MOTION is a CPU video renderer and editable JSON timeline for AI-directed music videos. A person or a tool-enabled agent directs the edit. The engine analyzes a local song, generates an initial shot list and renders the resulting project. It has no hosted inference server, account requirement, paid API or embedded language model.
+
+[![A train crossing a bridge at sunset](site/previews/departure.jpg)](https://maraljinmendee-netizen.github.io/motion-engine/site/previews/departure.mp4)
+
+**Departure** is an 18-second, 720p film with a stereo original score. Follow the traveler from the station through a shifting doorway and onto the open sea. [Timeline](examples/demo/departure.json) · [Score provenance](examples/demo/PROVENANCE.md) · [Web encode QC](examples/qa/departure.json)
+
+## From a new account
+
+1. Open the gallery, watch a study and choose the genre, mood, format, duration and output quality. Copy the production prompt. Each [plain text brief](prompts) also works offline.
+2. Paste into a new cloud session with a shell. Attach your authorized track and optional artwork, footage and SRT. If Git access fails, attach the source ZIP. No access to an earlier session is needed.
+3. Have the agent review the storyboard and first draft before rendering. Collect the MP4, analysis, project assets and QC from the cloud before disconnecting. Keep all song and client files private.
+4. With no AI tools, use a free hosted Python runtime such as [Colab](https://colab.research.google.com/github/maraljinmendee-netizen/motion-engine/blob/main/MOTION.ipynb) and edit JSON yourself. Use only available free capacity. Availability, GPU access, persistent storage and completion of long jobs are never guaranteed.
+
+## Reproduce in an isolated cloud shell
+
+Use CPython 3.12 on Linux, FFmpeg with ffprobe, libx264 and AAC, and DejaVu Sans. The tested runtime is listed in [QA](docs/QA.md). On Debian with package installation permitted, use `apt-get install ffmpeg fonts-dejavu-core python3-venv`. Start at the repository root.
+
+```sh
+git clone https://github.com/maraljinmendee-netizen/motion-engine.git
+cd motion-engine
+sha256sum -c SHA256SUMS.txt
 python -m venv .venv
-source .venv/bin/activate
+. .venv/bin/activate
 python -m pip install -r requirements.txt
-# Install system ffmpeg + ffprobe through your environment's package manager if absent.
 python -m motion doctor
 python -m unittest discover -s tests -v
+python -m motion render examples/demo/departure.json -o work/departure.mp4 --crf 17
+python -m motion qc work/departure.mp4 -o work/qc.json
 ```
-If already installed, do not reinstall. An optional system DejaVu Sans font improves text consistency. No downloads or API requests occur during the core render.
 
-## First video
-```bash
-mkdir -p work
-python -m motion analyze /path/to/song.wav -o work/analysis.json
-python -m motion plan --audio /path/to/song.wav --style liquid-chrome --seconds 30 --width 1280 --height 720 --fps 24 -o work/project.json
-# Review and edit the timeline JSON before rendering.
-python -m motion validate work/project.json
-python -m motion render work/project.json -o work/music-video.mp4
-python -m motion qc work/music-video.mp4 -o work/qc.json
+To direct an independent edit, substitute your own input in the following example. Work inside a new private directory. Review the confidence, pulse, onsets, energy regions and shot cues. Adjust the generated JSON to follow a motif, build, climax and ending.
+
+```sh
+song=examples/demo/original-score.wav
+python -m motion analyze "$song" -o work/analysis.json
+python -m motion plan --audio "$song" --genre cinematic --mood dreamy --style night-platform --also afterlight-express --also tidal-archive --seed 73 -o work/edit.json
+python -m motion validate work/edit.json
+python -m motion render work/edit.json --draft -o work/draft.mp4
+python -m motion render work/edit.json --crf 17 -o work/master.mp4
+python -m motion qc work/master.mp4 -o work/report.json
+python -m motion bundle work/edit.json -o work/private-project
 ```
-Omit `--seconds` to use the decoded song duration; no music is generated or fetched by this engine. For a silent test, omit `--audio` and specify `--seconds`. The plan command creates a starting timeline, not a complete creative concept. Beat/tempo are estimates, not guaranteed song structure. Supply authorized lyric text manually and set timed text clips to verified timestamps. Graphics are fully original; no external visual assets are fetched.
 
-## Gallery
-Open `site/index.html`; all files work together as a static site (no backend, analytics, login, or uploads). For serving it in your cloud session:
-```bash
-python -m http.server 8000 --directory site
-```
-The site has a downloadable/copyable prompt and an optional verified GitHub URL field. Source and rendered previews ship in this ZIP. It is ready to host, not necessarily publicly deployed. See `docs/PUBLISH.md` for the user's repository and Pages steps.
+## Project guide
 
-## Reproduce previews and optional Blender scene
-```bash
-python -m motion render examples/previews/liquid-chrome.json -o work/liquid-chrome.mp4
-python -m motion qc work/liquid-chrome.mp4
-blender -b --factory-startup --python examples/make_blender_scene.py -- "$PWD/work/sculpture.blend"
-python -m motion blender-render work/sculpture.blend --start 1 --end 12 --fps 12 --percent 50 -o work/sculpture.mp4
-```
-Render individual styles or use `python examples/render_previews.py`. Subject motion is procedural, 2D/2.5D; the Blender adapter can ingest an AI-authored or user-supplied 3D scene. The baseline six styles do NOT require Blender or GPU.
+- [Editing, time, effects, audio, text and 3D](docs/ENGINE.md)
+- [Upstream tools, licenses and compute limits](docs/RESEARCH.md)
+- [Tests, visual review and limitations](docs/QA.md)
+- [Publishing and maintaining the site](docs/PUBLISH.md)
+- [Agent instructions](AGENTS.md) and [twelve editable studies](examples/previews)
 
-## What is included
-- `motion/`: original engine code; JSON timeline, camera, layers, media import, fades, effects, CPU shaders, FFmpeg encoder and optional Blender scene adapter.
-- `examples/previews/`: six exact timelines matching the included motion studies.
-- `site/`: separate static visual gallery and prompt builder.
-- `tests/`: deterministic renderer, timeline, audio and end-to-end regression tests.
-- `docs/`: commands/schema, upstream links and license review, publishing and QA notes.
-- `START_HERE.txt`: portable default prompt.
-- `docs/workflows/ci.yml`: public standard CI candidate; no paid compute requested.
+Use `python examples/render_previews.py` to regenerate the twelve silent clips and posters. `python examples/export_prompts.py` regenerates the style catalog and text prompts with Node. The static site runs from site/index.html. The archived v0.1 reel reflects the earlier renderers. For exact historical source see [v0.1 snapshot](https://github.com/maraljinmendee-netizen/motion-engine/tree/b7725399fbc35badfb2b2e2f3f369c19d43ef2ac). Reproducibility depends on assets, seeds, fonts and tool builds. Video bitstreams may vary between machines.
 
-## Current limitations
-This is a working v0.1, not a mature professional-grade editor. It does not perform automatic semantic scene generation, speech/lyrics transcription, lip-sync, rigged acting, AI image/video generation, GPU shaders or perfect beat/phrase detection. It cannot make unavailable free compute appear. The CPU renderer draws a medium-resolution procedural image and upscales it; 1080p export does not make the source equivalent to native 1080p photoreal footage. Some effects are artistic raster transforms, not physically accurate simulations. Long videos take time and imported video frames require temporary disk space. Plan to split long projects into sequences or use short source trims. No account-specific dependencies or secrets are stored.
+## Rights
+
+No license has been selected for the original source or artwork. Publication does not grant a general redistribution license. Third-party components retain their own terms. Only attach material you have permission to process. The gallery does not upload files.

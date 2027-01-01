@@ -5,8 +5,14 @@ test_end_to_end_composite_import_audio (test_engine.EngineTests.test_end_to_end_
 test_plan_and_validation (test_engine.EngineTests.test_plan_and_validation) ... ok
 test_portrait_presets (test_engine.EngineTests.test_portrait_presets) ... ok
 test_silent_audio (test_engine.EngineTests.test_silent_audio) ... ok
+test_envelope_and_section_coverage (test_production.Production.test_envelope_and_section_coverage) ... ok
+test_keyframe_curves_and_invalid (test_production.Production.test_keyframe_curves_and_invalid) ... ok
+test_mix_relocate_mask_and_blur (test_production.Production.test_mix_relocate_mask_and_blur) ... ok
+test_pacing_and_multiple_styles (test_production.Production.test_pacing_and_multiple_styles) ... ok
+test_square_presets (test_production.Production.test_square_presets) ... ok
+test_subtitle_trim_safe_area (test_production.Production.test_subtitle_trim_safe_area) ... ok
 
 ----------------------------------------------------------------------
-Ran 7 tests in 4.617s
+Ran 13 tests in 3.620s
 
 OK

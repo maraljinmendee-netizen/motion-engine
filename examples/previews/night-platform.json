@@ -1,0 +1,32 @@
+{
+  "width": 960,
+  "height": 540,
+  "fps": 24,
+  "duration": 6,
+  "clips": [
+    {
+      "start": 0,
+      "end": 6,
+      "style": "night-platform",
+      "seed": 52,
+      "params": {
+        "light": 1.0,
+        "speed": 1,
+        "reactivity": 0.9,
+        "phase": 0.0
+      },
+      "camera": [
+        {
+          "time": 0,
+          "zoom": 1.02
+        },
+        {
+          "time": 6,
+          "zoom": 1.1,
+          "pan_x": -0.021
+        }
+      ],
+      "effects": []
+    }
+  ]
+}

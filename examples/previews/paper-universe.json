@@ -21,7 +21,13 @@
           "pan_x": 0.012
         }
       ],
-      "effects": []
+      "effects": [],
+      "params": {
+        "light": 1.0,
+        "speed": 1,
+        "reactivity": 0.9,
+        "phase": 0.0
+      }
     },
     {
       "start": 3.5,
@@ -45,7 +51,13 @@
           "type": "vignette",
           "amount": 0.18
         }
-      ]
+      ],
+      "params": {
+        "light": 1.0,
+        "speed": 1,
+        "reactivity": 0.9,
+        "phase": 3.5
+      }
     }
   ]
 }

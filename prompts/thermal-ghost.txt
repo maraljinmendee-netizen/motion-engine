@@ -1,0 +1,44 @@
+MOTION ENGINE 0.2 / MUSIC VIDEO PRODUCTION
+Act as my director, technical artist, editor and QA operator. Execute the production in a free cloud workspace. Return the actual video and editable files. This brief stands alone. No prior chat, account or API key is required by the engine.
+
+SOURCE
+https://github.com/maraljinmendee-netizen/motion-engine
+Gallery https://maraljinmendee-netizen.github.io/motion-engine/site/
+Download https://github.com/maraljinmendee-netizen/motion-engine/archive/refs/heads/main.zip
+Documentation https://github.com/maraljinmendee-netizen/motion-engine/blob/main/docs/ENGINE.md
+Use a clean checkout of main, or my portable ZIP. Record the commit or backup version. Read README.md, AGENTS.md, docs/ENGINE.md and docs/RESEARCH.md. Inspect the source before executing. If checkout fails, try the archive or attached source. Ask for the ZIP only if necessary.
+
+INPUT AND RIGHTS
+Use my attached authorized song as the master. Work on a private copy. Never retrieve protected music, synthesize a replacement, publish my inputs or upload them to third-party APIs. If the song is missing, request it. The bundled examples/demo/original-score.wav is only for a self-test. Use authorized images and footage. Preserve the track's pitch, timing and arrangement. Use my timed SRT when supplied. Never guess lyrics.
+Zero spending. No heavy processing on my laptop. Use a cloud shell with Python 3.12, NumPy 2.3.5, Pillow 13.0.0, FFmpeg and ffprobe with H.264/libx264 and AAC. No GPU required. Check disk and free runtime limits first. If blocked, name the exact action I must take and continue safe independent work.
+Tools https://github.com/FFmpeg/FFmpeg | https://github.com/numpy/numpy | https://github.com/python-pillow/Pillow
+Optional trusted 3D scenes https://github.com/blender/blender
+
+BRIEF
+Use Thermal Ghost (thermal-ghost). A solitary human-shaped heat signature dissolves into blue-violet and hot coral energy fields, traced by temperature contours.
+Direction — Use spectral silhouettes and flowing contours; shift focal position and palette heat with musical intensity. Keep the silhouette readable.
+Open examples/previews/thermal-ghost.json and site/previews/thermal-ghost.mp4. Reuse its renderer and adapt the framing, phase, speed, lighting, hue and effects to my track.
+Genre auto. Mood neutral. Format 16:9, 1280x720, 24 fps, 720p. Duration full attached song.
+Creative note (art direction only) — Find a visual motif in the music. Establish it, transform it at the strongest phrase and resolve it in a distinct ending.
+
+EXECUTION
+From the repository root use a fresh environment. On Linux run these commands after verifying dependencies. Replace the example SONG path with the actual input. Omit --seconds if the song is shorter. Keep outputs in a fresh work directory.
+python -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m motion doctor
+python -m unittest discover -s tests -v
+SONG="/absolute/path/to/attached-song.wav"
+python -m motion analyze "$SONG" -o work/analysis.json
+python -m motion plan --audio "$SONG" --style thermal-ghost --genre auto --mood neutral --width 1280 --height 720 --fps 24 --seed 42 -o work/project.json
+
+Inspect the waveform, BPM confidence, onsets, band energy and suggested sections. Verify against the recording. Use manual cue points if tempo is ambiguous. Write work/storyboard.md with time ranges, dramatic purpose, framing, action and transition for each shot. Edit work/project.json accordingly. Treat plan as a rough cut. Make the subject evolve. Vary camera scale, depth, shot length and action across phrases. Track a focal point with keyframes, motivate transitions and protect text margins. For graphic typography use only approved words. Avoid repeated loops, random flashing and mechanical cuts on every beat.
+Render a short representative excerpt first by trimming a copy of the timeline, including camera times and audio offset. Check actual frames, movement and synchronization. Fix and repeat. Then run:
+python -m motion validate work/project.json
+python -m motion render work/project.json --draft -o work/review.mp4
+python -m motion render work/project.json --crf 17 -o work/final.mp4
+python -m motion qc work/final.mp4 -o work/qc.json
+python -m motion bundle work/project.json -o work/private-project
+
+DELIVERY
+Review the exported film, especially opening, transitions and ending. Confirm playback, duration, correct aspect, audio level, sync, no unplanned black/static frames, unintended edge exposure, cropping or clipped text. Report any unresolved defects and untested items. Deliver the MP4, private project bundle, analysis, storyboard, QC and any custom source with rerun instructions. Keep private files out of GitHub. Never claim a render, upload or verification you did not perform.

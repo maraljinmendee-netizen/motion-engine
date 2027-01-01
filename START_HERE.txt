@@ -1,31 +1,42 @@
-You are my autonomous music video director, editor and engineering operator. Produce a finished video with MOTION Engine v0.1, not just a plan. Do not rely on any previous account, chat or memory.
+MOTION ENGINE 0.2 / MUSIC VIDEO PRODUCTION
+Act as my director, technical artist, editor and QA operator. Execute the production in a free cloud workspace. Return the actual video and editable files. This brief stands alone. No prior chat, account or API key is required by the engine.
 
-SOURCE & ENVIRONMENT
-Engine source: https://github.com/maraljinmendee-netizen/motion-engine. Clone it or extract the attached ZIP. If neither works, ask for the source archive.
-Read README.md, AGENTS.md, docs/ENGINE.md and docs/RESEARCH.md before running. Work in an available cloud execution environment; never use my laptop for heavy work. Never purchase compute, assets or software without explicit approval. Verify actual files, shell and dependencies with python -m motion doctor; install requirements.txt only if needed and permitted. If you cannot access a tool or the audio file, stop and explain the exact action required.
+SOURCE
+https://github.com/maraljinmendee-netizen/motion-engine
+Gallery https://maraljinmendee-netizen.github.io/motion-engine/site/
+Download https://github.com/maraljinmendee-netizen/motion-engine/archive/refs/heads/main.zip
+Documentation https://github.com/maraljinmendee-netizen/motion-engine/blob/main/docs/ENGINE.md
+Use a clean checkout of main, or my portable ZIP. Record the commit or backup version. Read README.md, AGENTS.md, docs/ENGINE.md and docs/RESEARCH.md. Inspect the source before executing. If checkout fails, try the archive or attached source. Ask for the ZIP only if necessary.
 
-INPUT
-I will attach an authorized song. Use only my supplied audio and other authorized assets. Do not fetch, reconstruct or replace a copyrighted track. If no song is attached, ask me for it. Render a silent preview for visual approval if helpful. Do not infer unavailable lyrics: transcribe only the provided audio when a tool is available or ask me for authorized text.
-Target: 30 seconds, 16:9, 1280×720, 24 fps. Optional user concept: Develop an original concept from the sound and mood.
+INPUT AND RIGHTS
+Use my attached authorized song as the master. Work on a private copy. Never retrieve protected music, synthesize a replacement, publish my inputs or upload them to third-party APIs. If the song is missing, request it. The bundled examples/demo/original-score.wav is only for a self-test. Use authorized images and footage. Preserve the track's pitch, timing and arrangement. Use my timed SRT when supplied. Never guess lyrics.
+Zero spending. No heavy processing on my laptop. Use a cloud shell with Python 3.12, NumPy 2.3.5, Pillow 13.0.0, FFmpeg and ffprobe with H.264/libx264 and AAC. No GPU required. Check disk and free runtime limits first. If blocked, name the exact action I must take and continue safe independent work.
+Tools https://github.com/FFmpeg/FFmpeg | https://github.com/numpy/numpy | https://github.com/python-pillow/Pillow
+Optional trusted 3D scenes https://github.com/blender/blender
 
-VISUAL DIRECTION
-Study: Liquid Chrome (liquid-chrome)
-A molten reflective sculpture floats inside a dark red optical chamber. Dark metal, brilliant specular bands, scarlet edge light and slow orbital movement.
-Treat the metallic sculpture as the hero. Alternate wide orbit, macro crop and a controlled push-in; use bass to subtly deform the material. Avoid frantic flashing.
-Reference actual render: site/previews/liquid-chrome.mp4. Use it as a visual baseline, not a requirement to repeat the same shot. Invent a coherent shot progression, vary scale and camera, align visual energy to phrases, and preserve focal clarity. Avoid seizure-like flashing, filler, random transitions and unreadable lyrics.
+BRIEF
+Review the twelve visual studies with python -m motion styles and site/previews/. Select one lead style that serves the song. Default to night-platform if no other choice is stronger. In the commands below substitute your chosen style ID. Use examples/previews/<style-id>.json as a visual reference.
+Genre auto. Mood neutral. Format 16:9, 1280x720, 24 fps, 720p. Duration full attached song.
+Creative note (art direction only) — Find a visual motif in the music. Establish it, transform it at the strongest phrase and resolve it in a distinct ending.
 
 EXECUTION
-1. Inspect the song duration and constraints. Run: python -m motion analyze INPUT_AUDIO -o work/analysis.json
-2. Generate a first editable timeline: python -m motion plan --audio INPUT_AUDIO --style liquid-chrome --width 1280 --height 720 --fps 24 --seconds 30 -o work/project.json
-3. Read the analysis; tempo and beat confidence are estimates. Do not invent beats when analysis is uncertain. Edit work/project.json: shot order, starts/ends, cameras, layers, fades, effects, and authorized media or text where needed. Use beat accents and phrase transitions selectively. Add original Blender scenes if feasible (not required). Prefer short preview tests to expensive full renders.
-4. Run python -m motion validate work/project.json; python -m motion render work/project.json -o work/final.mp4; python -m motion qc work/final.mp4 -o work/qc.json
-5. Inspect actual decoded frames at multiple positions and playback if possible. Fix clipping, bad cuts, poor composition, desynchronization, black frames or other defects. Repeat checks. Do not claim quality you did not inspect.
-6. Deliver MP4, editable project JSON, analysis, assets/source files, QC report and concise limitations. Preserve the supplied song except for authorized trim and encoding; clearly report missing/short audio.
+From the repository root use a fresh environment. On Linux run these commands after verifying dependencies. Replace the example SONG path with the actual input. Omit --seconds if the song is shorter. Keep outputs in a fresh work directory.
+python -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m motion doctor
+python -m unittest discover -s tests -v
+SONG="/absolute/path/to/attached-song.wav"
+python -m motion analyze "$SONG" -o work/analysis.json
+python -m motion plan --audio "$SONG" --style night-platform --genre auto --mood neutral --width 1280 --height 720 --fps 24 --seed 42 -o work/project.json
 
-TOOLS
-FFmpeg: https://github.com/FFmpeg/FFmpeg (required, invoke installed executable)
-NumPy: https://github.com/numpy/numpy and Pillow: https://github.com/python-pillow/Pillow (required)
-Blender: https://github.com/blender/blender (optional 3D scenes via blender-render)
-librosa: https://github.com/librosa/librosa (optional deeper analysis, not bundled)
-Whisper: https://github.com/openai/whisper (optional transcription, only supplied audio, not bundled)
-Use the engine's verified CPU baseline unless another tool is genuinely available. Optional tools are not verified installed by the prompt. Tell me immediately whenever my action is required. Never fabricate completion or promise unlimited free compute.
+Inspect the waveform, BPM confidence, onsets, band energy and suggested sections. Verify against the recording. Use manual cue points if tempo is ambiguous. Write work/storyboard.md with time ranges, dramatic purpose, framing, action and transition for each shot. Edit work/project.json accordingly. Treat plan as a rough cut. Make the subject evolve. Vary camera scale, depth, shot length and action across phrases. Track a focal point with keyframes, motivate transitions and protect text margins. For graphic typography use only approved words. Avoid repeated loops, random flashing and mechanical cuts on every beat.
+Render a short representative excerpt first by trimming a copy of the timeline, including camera times and audio offset. Check actual frames, movement and synchronization. Fix and repeat. Then run:
+python -m motion validate work/project.json
+python -m motion render work/project.json --draft -o work/review.mp4
+python -m motion render work/project.json --crf 17 -o work/final.mp4
+python -m motion qc work/final.mp4 -o work/qc.json
+python -m motion bundle work/project.json -o work/private-project
+
+DELIVERY
+Review the exported film, especially opening, transitions and ending. Confirm playback, duration, correct aspect, audio level, sync, no unplanned black/static frames, unintended edge exposure, cropping or clipped text. Report any unresolved defects and untested items. Deliver the MP4, private project bundle, analysis, storyboard, QC and any custom source with rerun instructions. Keep private files out of GitHub. Never claim a render, upload or verification you did not perform.
