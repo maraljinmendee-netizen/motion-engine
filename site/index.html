@@ -6,8 +6,8 @@
 <meta name="theme-color" content="#101010">
 <title>MOTION — Visual Library</title>
 <meta name="description" content="Watch original moving-image studies and take a production brief into your next cloud session.">
-<link rel="stylesheet" href="style.css">
-<script src="styles.js" defer></script><script src="prompt.js" defer></script><script src="app.js" defer></script>
+<link rel="stylesheet" href="style.css?v=2">
+<script src="styles.js" defer></script><script src="prompt.js" defer></script><script src="app.js?v=2" defer></script>
 </head>
 <body>
 <header><a class="brand" href="./" aria-label="Motion home"><svg viewBox="0 0 44 30" width="40" height="28" fill="currentColor" aria-hidden="true"><path d="M0 28 11 2h8L8 28zm12 0L23 2h8L20 28zm12 0L35 2h8L32 28z"/></svg>MOTION</a>
@@ -37,14 +37,15 @@
 <a href="https://github.com/maraljinmendee-netizen/motion-engine/archive/refs/heads/main.zip">Download engine ZIP</a>
 <a href="https://github.com/maraljinmendee-netizen/motion-engine/blob/main/docs/ENGINE.md">Engine manual</a>
 <a href="https://github.com/maraljinmendee-netizen/motion-engine/blob/main/docs/RESEARCH.md">Tools &amp; licenses</a>
+<a href="previews/portrait.mp4">Portrait example</a>
 <a href="previews/demo-reel.mp4">Original six-style reel</a>
 </div>
 </section>
 </main>
 <footer>MOTION ENGINE &nbsp; 0.2 <a href="#library">Back to library</a></footer>
-<dialog id="screen"><div class="top"><span class="micro" id="screenname">Departure</span><button class="close" aria-label="Close film">×</button></div><video controls playsinline preload="none" poster="previews/departure.jpg" src="previews/departure.mp4"></video></dialog>
+<dialog id="screen"><div class="top"><span class="micro" id="screenname">Departure</span><button class="expand" type="button">Fullscreen</button><button class="close" aria-label="Close film">×</button></div><video controls playsinline preload="none" poster="previews/departure.jpg" src="previews/departure.mp4"></video></dialog>
 <dialog id="studio" aria-labelledby="style">
-<div class="top"><span class="micro" id="category"></span><button class="close" aria-label="Close style">×</button></div>
+<div class="top"><span class="micro" id="category"></span><button class="expand" type="button">Fullscreen</button><button class="close" aria-label="Close style">×</button></div>
 <div class="spread">
 <div><video id="clip" controls muted loop playsinline preload="none"></video>
 <h2 id="style"></h2><p id="intro"></p><p id="direction"></p><p class="tools"><a id="preset">Preset JSON</a> &nbsp; / &nbsp; <a href="https://github.com/maraljinmendee-netizen/motion-engine/blob/main/docs/ENGINE.md">Engine manual</a></p></div>

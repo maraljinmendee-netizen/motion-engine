@@ -1,0 +1,82 @@
+{
+  "width": 720,
+  "height": 1280,
+  "fps": 24,
+  "duration": 6.0,
+  "genre": "cinematic",
+  "mood": "dark",
+  "clips": [
+    {
+      "start": 0,
+      "end": 4.708333333333333,
+      "style": "night-platform",
+      "seed": 42,
+      "cue": "establish",
+      "energy": "lift",
+      "params": {
+        "speed": 0.766,
+        "reactivity": 0.72,
+        "hue": 0,
+        "light": 0.78
+      },
+      "camera": [
+        {
+          "time": 0,
+          "zoom": 1.06,
+          "pan_y": 0.015
+        },
+        {
+          "time": 2.8,
+          "zoom": 1.25,
+          "pan_y": 0.07
+        },
+        {
+          "time": 4.708333333333333,
+          "zoom": 1.12,
+          "pan_y": -0.05
+        }
+      ],
+      "effects": [
+        {
+          "type": "vignette",
+          "amount": 0.29
+        }
+      ]
+    },
+    {
+      "start": 4.708333333333333,
+      "end": 6.0,
+      "style": "night-platform",
+      "seed": 43,
+      "cue": "resolve",
+      "energy": "lift",
+      "params": {
+        "speed": 0.766,
+        "reactivity": 0.72,
+        "hue": 6,
+        "light": 0.78
+      },
+      "camera": [
+        {
+          "time": 0,
+          "zoom": 1.14,
+          "pan_x": 0
+        },
+        {
+          "time": 1.291666666666667,
+          "zoom": 1.03,
+          "pan_x": -0.01110000000000001,
+          "ease": "smooth"
+        }
+      ],
+      "effects": [
+        {
+          "type": "vignette",
+          "amount": 0.29
+        }
+      ]
+    }
+  ],
+  "audio": "original-score.wav",
+  "audio_offset": 0
+}

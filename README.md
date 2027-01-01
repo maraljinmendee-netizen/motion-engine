@@ -6,7 +6,7 @@ MOTION is a CPU video renderer and editable JSON timeline for AI-directed music 
 
 [![A train crossing a bridge at sunset](site/previews/departure.jpg)](https://maraljinmendee-netizen.github.io/motion-engine/site/previews/departure.mp4)
 
-**Departure** is an 18-second, 720p film with a stereo original score. Follow the traveler from the station through a shifting doorway and onto the open sea. [Timeline](examples/demo/departure.json) · [Score provenance](examples/demo/PROVENANCE.md) · [Web encode QC](examples/qa/departure.json)
+**Departure** is an 18-second, 720p film with a stereo original score. Follow the traveler from the station through a shifting doorway and onto the open sea. [Timeline](examples/demo/departure.json) · [Score provenance](examples/demo/PROVENANCE.md) · [Web encode QC](examples/qa/departure.json) · [Portrait reproduction](https://maraljinmendee-netizen.github.io/motion-engine/site/previews/portrait.mp4)
 
 ## From a new account
 

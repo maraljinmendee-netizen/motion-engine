@@ -61,3 +61,25 @@ for(const d of [screening,studio]){
   d.querySelector('.close').onclick=()=>d.close();d.onclose=()=>d.querySelector('video').pause();
   d.onclick=e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()}};
 }
+// Keep a full-tab viewer available in embedded browsers without the Fullscreen API.
+for(const d of [screening,studio]){
+  const expand=d.querySelector('.expand'),v=d.querySelector('video');
+  function wide(on){
+    d.classList.toggle('wide',on);
+    expand.textContent=on?'Exit fullscreen':'Fullscreen';
+    d.scrollTop=0;
+  }
+  expand.onclick=async()=>{
+    if(d.classList.contains('wide')){wide(false);return}
+    if(v.requestFullscreen&&document.fullscreenEnabled){
+      try{await v.requestFullscreen();return}catch(e){/* use full-tab mode */}
+    }else if(v.webkitEnterFullscreen){
+      try{v.webkitEnterFullscreen();return}catch(e){/* use full-tab mode */}
+    }
+    wide(true);
+  };
+  d.addEventListener('close',()=>wide(false));
+  d.addEventListener('cancel',e=>{
+    if(d.classList.contains('wide')){e.preventDefault();wide(false)}
+  });
+}

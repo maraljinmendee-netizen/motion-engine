@@ -29,3 +29,15 @@ Release review on 1 January 2027 in a cloud workspace. The four v0.1 artifacts w
 | Gravity Field | Projected rings precess and particles scale with depth. The core remains clear. |
 
 Review used sampled frame sequences plus all-frame automated change metrics. Long music videos, premium GPU hardware, every font, automatic singing transcription, third-party generative services and independent accounts have not been tested. A 1080p canvas does not guarantee native detail in all layers. Inspect each requested aspect ratio and timing before delivery.
+
+## Fresh-context and publication checks
+
+At [release commit 7fd82df](https://github.com/maraljinmendee-netizen/motion-engine/commit/7fd82df5f54ef9547558d3166b7b49107fcee4bf) the public project and gallery were deployed through GitHub Pages. The release was tested as follows.
+
+- The GitHub interface supplied 30 files to a separate empty directory. Each was checked against its Git blob ID, including the bundled original WAV. A second clean venv installed the pinned dependencies. pip check and all 13 cases passed without relying on the development checkout.
+- The downloaded prompt generator created a Night Platform brief with cinematic genre, dark mood, portrait framing, six seconds and HD quality. Its generated CLI settings matched the live copied brief. The operator edited the camera to follow reflections, rendered a draft and a 720×1280 final, ran QC and packaged the timeline with the referenced audio. The moved project validated. [Output](../site/previews/portrait.mp4) · [Portable timeline](../examples/demo/portrait.json) · [Report](../examples/qa/portrait.json).
+- The notebook's input, edit, rendering, QC and packaging cells ran against the retrieved checkout in a cloud Python process. Git clone, Google Colab service access, interactive uploads and browser downloads in a real notebook were not tested.
+- In the public cloud browser, the 18-second film played and playback time advanced for all 12 individual previews. Search, category narrowing, portrait settings, note input and clipboard output for all styles and the master were exercised. A native fullscreen click did not visibly expand the player on that browser, so a dedicated fullscreen action with a full-tab fallback was added.
+- Run `python tests/check_gallery.py` for relative link checks, reports, prompt parity and 108 setting combinations. `tests/site_smoke.py` is optional. Its local Chromium executable was unavailable, and the browser CDN declined the install, so its mobile-viewport assertions have not run. The live browser checks above were performed separately.
+
+This was a clean-source reproduction in a single cloud workspace, with no independent-account or autonomous third-party model test. The interface to an AI is the production brief, JSON and CLI. No service promises unlimited free computation.

@@ -65,3 +65,12 @@ h1{font-size:62px;margin:9px 0}.primary{margin-top:16px}#feature p{max-width:305
 #workflow .links{grid-template-columns:1fr}select{font-size:14px}#style{margin-top:14px}
 }
 @media(prefers-reduced-motion:reduce){.still img{transition:none}}
+#feature p{text-shadow:0 1px 4px #000,0 2px 8px #000}
+.expand{font-size:14px;margin-left:auto;margin-right:18px}
+dialog.wide{position:fixed;inset:0;width:100vw;height:100dvh;max-width:none;max-height:none;border:0;border-radius:0;padding:0;background:#000}
+dialog.wide .top{padding-inline:16px;height:52px}
+dialog.wide .spread{display:block}
+dialog.wide .spread>div+div,dialog.wide .spread>div>:not(video){display:none}
+dialog.wide video{width:100vw;height:calc(100dvh - 52px);max-height:none;object-fit:contain}
+video:fullscreen{max-height:none;width:100vw;height:100vh;background:black;object-fit:contain}
+@media(max-width:500px){.top .micro{font-size:10px;letter-spacing:0}.expand{margin-right:8px;font-size:13px}}
