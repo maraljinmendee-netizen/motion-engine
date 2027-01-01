@@ -1,0 +1,32 @@
+import assert from 'node:assert/strict';
+import {spawn} from 'node:child_process';
+import {resolve} from 'node:path';
+const {chromium}=await import(process.env.PLAYWRIGHT_MODULE || 'playwright');
+const url=process.env.TEST_URL||"http://127.0.0.1:8766/site/";
+const server=process.env.TEST_URL?null:spawn("python",["-m","http.server","8766","--bind","127.0.0.1"],{stdio:"ignore"});
+try{
+ if(server)await new Promise(r=>setTimeout(r,600));
+ const browser=await chromium.launch({executablePath:process.env.CHROMIUM||"/tmp/chromium",args:["--no-sandbox","--disable-dev-shm-usage","--autoplay-policy=no-user-gesture-required"],headless:true});
+ const ctx=await browser.newContext({viewport:{width:1440,height:1000},permissions:["clipboard-read","clipboard-write"]});
+ const page=await ctx.newPage();const errors=[];page.on("pageerror",e=>errors.push(e.message));
+ await page.goto(url);await page.waitForSelector('[data-watch="wall-monument"]');
+ assert.equal(await page.locator("[data-watch]").count(),25);
+ await page.screenshot({path:"work/type-lab-desktop.png"});
+ await page.click('[data-watch="wall-monument"]');await page.waitForFunction(()=>document.getElementById('video').currentTime>.15);
+ await page.click("#before");await page.waitForFunction(()=>document.getElementById('video').currentTime>.15);
+ await page.click("#before");await page.waitForFunction(()=>document.getElementById('video').currentTime>.15);
+ await page.click("#add");await page.locator("#preview .close").click();
+ await page.click('[data-lang="en"]');assert.ok((await page.locator('[data-watch="wall-monument"] img').getAttribute("src")).endsWith("-en.jpg"));
+ await page.selectOption("#family","Spatial underground");assert.equal(await page.locator("[data-watch]").count(),5);
+ await page.click('[data-fav="architectural-slice"]');await page.click("#favorites");assert.equal(await page.locator("[data-watch]").count(),1);
+ await page.click('[data-select="architectural-slice"]');await page.click("#open");await page.selectOption("#ratio","9:16");await page.fill("#notes","Өө Үү Ёё — original footage");
+ const prompt=await page.locator("#prompt").inputValue();assert.ok(prompt.includes('"height": 1920'));assert.ok(prompt.includes("architectural-slice"));assert.ok(prompt.includes("Өө Үү Ёё"));
+ await page.click("#copy");await page.waitForFunction(()=>document.querySelector("#copied").textContent==="Copied");
+ assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),prompt);await page.locator("#builder .close").click();
+ await page.click('[data-matte="room"]');await page.waitForFunction(()=>document.getElementById('video').currentTime>.15);await page.locator("#preview .close").click();
+ await page.click("#favorites");await page.selectOption("#family","");await page.fill("#search","chrome");await page.fill("#search","Mercury");assert.equal(await page.locator("[data-watch]").count(),1);
+ await page.fill("#search","");await page.setViewportSize({width:390,height:844});await page.screenshot({path:"work/type-lab-mobile.png"});
+ assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));assert.deepEqual(errors,[]);
+ console.log("PASS: 25 cards, real video playback, before/after, English, family, favorites, multi-selection, prompt, clipboard, matte playback, responsive mobile, zero JS errors.");
+ await browser.close();
+}finally{server?.kill()}

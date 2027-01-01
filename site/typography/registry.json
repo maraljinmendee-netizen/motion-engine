@@ -1,0 +1,1202 @@
+{
+  "wall-monument": {
+    "id": "wall-monument",
+    "title": "Wall Monument",
+    "family": "Spatial underground",
+    "layout": "stack",
+    "motion": "slam",
+    "material": "concrete",
+    "font": "bold",
+    "anchor": [
+      0.5,
+      0.43
+    ],
+    "width": 0.91,
+    "height": 0.57,
+    "rotation": -2,
+    "perspective": 0.14,
+    "depth": 8,
+    "footage": "green",
+    "genres": [
+      "rap",
+      "drill"
+    ],
+    "languages": [
+      "mn",
+      "en"
+    ],
+    "occlusion": true,
+    "purpose": "place words inside the scene, pass subject in front",
+    "timing": "Use supplied local word_times; anchor first word at or after zero. Short phrase entrance, hold, gentle exit. No speech transcription.",
+    "limitations": "2.5D homography, not solved 3D scene geometry. For tracked placement supply normalized track_keys. Occlusion requires an aligned subject matte. Review framing and edges.",
+    "parameters": [
+      "anchor",
+      "plate_width",
+      "plate_height",
+      "rotation",
+      "perspective",
+      "depth",
+      "font",
+      "color",
+      "accent",
+      "word_times",
+      "track_keys",
+      "keyword_index",
+      "entrance",
+      "opacity"
+    ],
+    "composition_rule": "Use a short exact phrase, retain punctuation and case. Avoid face coverage; where available use a subject matte or move into negative space. Do not repeat the same entry several cues in a row."
+  },
+  "floor-inscription": {
+    "id": "floor-inscription",
+    "title": "Floor Inscription",
+    "family": "Spatial underground",
+    "layout": "wide",
+    "motion": "plane",
+    "material": "steel",
+    "font": "speed",
+    "anchor": [
+      0.49,
+      0.73
+    ],
+    "width": 0.88,
+    "height": 0.3,
+    "rotation": -4,
+    "perspective": 0.46,
+    "depth": 4,
+    "footage": "stairs",
+    "genres": [
+      "rap",
+      "electronic"
+    ],
+    "languages": [
+      "mn",
+      "en"
+    ],
+    "occlusion": true,
+    "purpose": "place words inside the scene, pass subject in front",
+    "timing": "Use supplied local word_times; anchor first word at or after zero. Short phrase entrance, hold, gentle exit. No speech transcription.",
+    "limitations": "2.5D homography, not solved 3D scene geometry. For tracked placement supply normalized track_keys. Occlusion requires an aligned subject matte. Review framing and edges.",
+    "parameters": [
+      "anchor",
+      "plate_width",
+      "plate_height",
+      "rotation",
+      "perspective",
+      "depth",
+      "font",
+      "color",
+      "accent",
+      "word_times",
+      "track_keys",
+      "keyword_index",
+      "entrance",
+      "opacity"
+    ],
+    "composition_rule": "Use a short exact phrase, retain punctuation and case. Avoid face coverage; where available use a subject matte or move into negative space. Do not repeat the same entry several cues in a row."
+  },
+  "architectural-slice": {
+    "id": "architectural-slice",
+    "title": "Architectural Slice",
+    "family": "Spatial underground",
+    "layout": "split",
+    "motion": "shutter",
+    "material": "ivory",
+    "font": "bold",
+    "anchor": [
+      0.51,
+      0.43
+    ],
+    "width": 0.9,
+    "height": 0.64,
+    "rotation": 0,
+    "perspective": 0.23,
+    "depth": 0,
+    "footage": "green",
+    "genres": [
+      "rap",
+      "alternative"
+    ],
+    "languages": [
+      "mn",
+      "en"
+    ],
+    "occlusion": true,
+    "purpose": "place words inside the scene, pass subject in front",
+    "timing": "Use supplied local word_times; anchor first word at or after zero. Short phrase entrance, hold, gentle exit. No speech transcription.",
+    "limitations": "2.5D homography, not solved 3D scene geometry. For tracked placement supply normalized track_keys. Occlusion requires an aligned subject matte. Review framing and edges.",
+    "parameters": [
+      "anchor",
+      "plate_width",
+      "plate_height",
+      "rotation",
+      "perspective",
+      "depth",
+      "font",
+      "color",
+      "accent",
+      "word_times",
+      "track_keys",
+      "keyword_index",
+      "entrance",
+      "opacity"
+    ],
+    "composition_rule": "Use a short exact phrase, retain punctuation and case. Avoid face coverage; where available use a subject matte or move into negative space. Do not repeat the same entry several cues in a row."
+  },
+  "depth-counter": {
+    "id": "depth-counter",
+    "title": "Depth Counter",
+    "family": "Spatial underground",
+    "layout": "tower",
+    "motion": "rise",
+    "material": "shadow",
+    "font": "bold",
+    "anchor": [
+      0.72,
+      0.51
+    ],
+    "width": 0.43,
+    "height": 0.75,
+    "rotation": -5,
+    "perspective": 0.17,
+    "depth": 14,
+    "footage": "room",
+    "genres": [
+      "rap",
+      "pop"
+    ],
+    "languages": [
+      "mn",
+      "en"
+    ],
+    "occlusion": true,
+    "purpose": "place words inside the scene, pass subject in front",
+    "timing": "Use supplied local word_times; anchor first word at or after zero. Short phrase entrance, hold, gentle exit. No speech transcription.",
+    "limitations": "2.5D homography, not solved 3D scene geometry. For tracked placement supply normalized track_keys. Occlusion requires an aligned subject matte. Review framing and edges.",
+    "parameters": [
+      "anchor",
+      "plate_width",
+      "plate_height",
+      "rotation",
+      "perspective",
+      "depth",
+      "font",
+      "color",
+      "accent",
+      "word_times",
+      "track_keys",
+      "keyword_index",
+      "entrance",
+      "opacity"
+    ],
+    "composition_rule": "Use a short exact phrase, retain punctuation and case. Avoid face coverage; where available use a subject matte or move into negative space. Do not repeat the same entry several cues in a row."
+  },
+  "perspective-banner": {
+    "id": "perspective-banner",
+    "title": "Perspective Banner",
+    "family": "Spatial underground",
+    "layout": "wide",
+    "motion": "slide",
+    "material": "amber",
+    "font": "speed",
+    "anchor": [
+      0.5,
+      0.31
+    ],
+    "width": 0.89,
+    "height": 0.3,
+    "rotation": -10,
+    "perspective": 0.28,
+    "depth": 5,
+    "footage": "stairs",
+    "genres": [
+      "drill",
+      "electronic"
+    ],
+    "languages": [
+      "mn",
+      "en"
+    ],
+    "occlusion": true,
+    "purpose": "place words inside the scene, pass subject in front",
+    "timing": "Use supplied local word_times; anchor first word at or after zero. Short phrase entrance, hold, gentle exit. No speech transcription.",
+    "limitations": "2.5D homography, not solved 3D scene geometry. For tracked placement supply normalized track_keys. Occlusion requires an aligned subject matte. Review framing and edges.",
+    "parameters": [
+      "anchor",
+      "plate_width",
+      "plate_height",
+      "rotation",
+      "perspective",
+      "depth",
+      "font",
+      "color",
+      "accent",
+      "word_times",
+      "track_keys",
+      "keyword_index",
+      "entrance",
+      "opacity"
+    ],
+    "composition_rule": "Use a short exact phrase, retain punctuation and case. Avoid face coverage; where available use a subject matte or move into negative space. Do not repeat the same entry several cues in a row."
+  },
+  "negative-space": {
+    "id": "negative-space",
+    "title": "Negative Space",
+    "family": "Editorial",
+    "layout": "margin",
+    "motion": "track",
+    "material": "ivory",
+    "font": "serif",
+    "anchor": [
+      0.28,
+      0.43
+    ],
+    "width": 0.44,
+    "height": 0.62,
+    "rotation": 0,
+    "perspective": 0,
+    "depth": 0,
+    "footage": "shadow",
+    "genres": [
+      "ballad",
+      "indie"
+    ],
+    "languages": [
+      "mn",
+      "en"
+    ],
+    "occlusion": false,
+    "purpose": "strong hierarchy with deliberate negative space",
+    "timing": "Use supplied local word_times; anchor first word at or after zero. Short phrase entrance, hold, gentle exit. No speech transcription.",
+    "limitations": "2.5D homography, not solved 3D scene geometry. For tracked placement supply normalized track_keys. Occlusion requires an aligned subject matte. Review framing and edges.",
+    "parameters": [
+      "anchor",
+      "plate_width",
+      "plate_height",
+      "rotation",
+      "perspective",
+      "depth",
+      "font",
+      "color",
+      "accent",
+      "word_times",
+      "track_keys",
+      "keyword_index",
+      "entrance",
+      "opacity"
+    ],
+    "composition_rule": "Use a short exact phrase, retain punctuation and case. Avoid face coverage; where available use a subject matte or move into negative space. Do not repeat the same entry several cues in a row."
+  },
+  "headline-column": {
+    "id": "headline-column",
+    "title": "Headline Column",
+    "family": "Editorial",
+    "layout": "tower",
+    "motion": "cascade",
+    "material": "ivory",
+    "font": "bold",
+    "anchor": [
+      0.25,
+      0.48
+    ],
+    "width": 0.43,
+    "height": 0.78,
+    "rotation": 0,
+    "perspective": 0,
+    "depth": 0,
+    "footage": "room",
+    "genres": [
+      "rap",
+      "indie"
+    ],
+    "languages": [
+      "mn",
+      "en"
+    ],
+    "occlusion": false,
+    "purpose": "strong hierarchy with deliberate negative space",
+    "timing": "Use supplied local word_times; anchor first word at or after zero. Short phrase entrance, hold, gentle exit. No speech transcription.",
+    "limitations": "2.5D homography, not solved 3D scene geometry. For tracked placement supply normalized track_keys. Occlusion requires an aligned subject matte. Review framing and edges.",
+    "parameters": [
+      "anchor",
+      "plate_width",
+      "plate_height",
+      "rotation",
+      "perspective",
+      "depth",
+      "font",
+      "color",
+      "accent",
+      "word_times",
+      "track_keys",
+      "keyword_index",
+      "entrance",
+      "opacity"
+    ],
+    "composition_rule": "Use a short exact phrase, retain punctuation and case. Avoid face coverage; where available use a subject matte or move into negative space. Do not repeat the same entry several cues in a row."
+  },
+  "off-register": {
+    "id": "off-register",
+    "title": "Off Register",
+    "family": "Experimental Cyrillic",
+    "layout": "split",
+    "motion": "offset",
+    "material": "paper",
+    "font": "bold",
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "width": 0.84,
+    "height": 0.7,
+    "rotation": -8,
+    "perspective": 0,
+    "depth": 0,
+    "footage": "stairs",
+    "genres": [
+      "alternative",
+      "rap"
+    ],
+    "languages": [
+      "mn",
+      "en"
+    ],
+    "occlusion": false,
+    "purpose": "disrupt the grid, preserve authentic glyphs",
+    "timing": "Use supplied local word_times; anchor first word at or after zero. Short phrase entrance, hold, gentle exit. No speech transcription.",
+    "limitations": "2.5D homography, not solved 3D scene geometry. For tracked placement supply normalized track_keys. Occlusion requires an aligned subject matte. Review framing and edges.",
+    "parameters": [
+      "anchor",
+      "plate_width",
+      "plate_height",
+      "rotation",
+      "perspective",
+      "depth",
+      "font",
+      "color",
+      "accent",
+      "word_times",
+      "track_keys",
+      "keyword_index",
+      "entrance",
+      "opacity"
+    ],
+    "composition_rule": "Use a short exact phrase, retain punctuation and case. Avoid face coverage; where available use a subject matte or move into negative space. Do not repeat the same entry several cues in a row."
+  },
+  "glyph-assembly": {
+    "id": "glyph-assembly",
+    "title": "Glyph Assembly",
+    "family": "Experimental Cyrillic",
+    "layout": "grid",
+    "motion": "assemble",
+    "material": "ink",
+    "font": "mono",
+    "anchor": [
+      0.53,
+      0.47
+    ],
+    "width": 0.79,
+    "height": 0.69,
+    "rotation": -2,
+    "perspective": 0,
+    "depth": 0,
+    "footage": "room",
+    "genres": [
+      "experimental",
+      "electronic"
+    ],
+    "languages": [
+      "mn",
+      "en"
+    ],
+    "occlusion": false,
+    "purpose": "disrupt the grid, preserve authentic glyphs",
+    "timing": "Use supplied local word_times; anchor first word at or after zero. Short phrase entrance, hold, gentle exit. No speech transcription.",
+    "limitations": "2.5D homography, not solved 3D scene geometry. For tracked placement supply normalized track_keys. Occlusion requires an aligned subject matte. Review framing and edges.",
+    "parameters": [
+      "anchor",
+      "plate_width",
+      "plate_height",
+      "rotation",
+      "perspective",
+      "depth",
+      "font",
+      "color",
+      "accent",
+      "word_times",
+      "track_keys",
+      "keyword_index",
+      "entrance",
+      "opacity"
+    ],
+    "composition_rule": "Use a short exact phrase, retain punctuation and case. Avoid face coverage; where available use a subject matte or move into negative space. Do not repeat the same entry several cues in a row."
+  },
+  "diagonal-pressure": {
+    "id": "diagonal-pressure",
+    "title": "Diagonal Pressure",
+    "family": "Underground rap",
+    "layout": "wide",
+    "motion": "slam",
+    "material": "amber",
+    "font": "speed",
+    "anchor": [
+      0.55,
+      0.55
+    ],
+    "width": 0.88,
+    "height": 0.32,
+    "rotation": -12,
+    "perspective": 0,
+    "depth": 8,
+    "footage": "green",
+    "genres": [
+      "drill",
+      "rap"
+    ],
+    "languages": [
+      "mn",
+      "en"
+    ],
+    "occlusion": false,
+    "purpose": "accent strong attacks and compact phrases",
+    "timing": "Use supplied local word_times; anchor first word at or after zero. Short phrase entrance, hold, gentle exit. No speech transcription.",
+    "limitations": "2.5D homography, not solved 3D scene geometry. For tracked placement supply normalized track_keys. Occlusion requires an aligned subject matte. Review framing and edges.",
+    "parameters": [
+      "anchor",
+      "plate_width",
+      "plate_height",
+      "rotation",
+      "perspective",
+      "depth",
+      "font",
+      "color",
+      "accent",
+      "word_times",
+      "track_keys",
+      "keyword_index",
+      "entrance",
+      "opacity"
+    ],
+    "composition_rule": "Use a short exact phrase, retain punctuation and case. Avoid face coverage; where available use a subject matte or move into negative space. Do not repeat the same entry several cues in a row."
+  },
+  "street-stamp": {
+    "id": "street-stamp",
+    "title": "Street Stamp",
+    "family": "Underground rap",
+    "layout": "badge",
+    "motion": "stamp",
+    "material": "concrete",
+    "font": "bold",
+    "anchor": [
+      0.7,
+      0.56
+    ],
+    "width": 0.47,
+    "height": 0.47,
+    "rotation": 8,
+    "perspective": 0,
+    "depth": 2,
+    "footage": "room",
+    "genres": [
+      "rap",
+      "drill"
+    ],
+    "languages": [
+      "mn",
+      "en"
+    ],
+    "occlusion": false,
+    "purpose": "accent strong attacks and compact phrases",
+    "timing": "Use supplied local word_times; anchor first word at or after zero. Short phrase entrance, hold, gentle exit. No speech transcription.",
+    "limitations": "2.5D homography, not solved 3D scene geometry. For tracked placement supply normalized track_keys. Occlusion requires an aligned subject matte. Review framing and edges.",
+    "parameters": [
+      "anchor",
+      "plate_width",
+      "plate_height",
+      "rotation",
+      "perspective",
+      "depth",
+      "font",
+      "color",
+      "accent",
+      "word_times",
+      "track_keys",
+      "keyword_index",
+      "entrance",
+      "opacity"
+    ],
+    "composition_rule": "Use a short exact phrase, retain punctuation and case. Avoid face coverage; where available use a subject matte or move into negative space. Do not repeat the same entry several cues in a row."
+  },
+  "redaction": {
+    "id": "redaction",
+    "title": "Redaction",
+    "family": "Masked",
+    "layout": "strip",
+    "motion": "shutter",
+    "material": "ink",
+    "font": "mono",
+    "anchor": [
+      0.49,
+      0.67
+    ],
+    "width": 0.9,
+    "height": 0.25,
+    "rotation": 0,
+    "perspective": 0,
+    "depth": 0,
+    "footage": "green",
+    "genres": [
+      "rap",
+      "experimental"
+    ],
+    "languages": [
+      "mn",
+      "en"
+    ],
+    "occlusion": false,
+    "purpose": "reveal through a deliberate edge or subject",
+    "timing": "Use supplied local word_times; anchor first word at or after zero. Short phrase entrance, hold, gentle exit. No speech transcription.",
+    "limitations": "2.5D homography, not solved 3D scene geometry. For tracked placement supply normalized track_keys. Occlusion requires an aligned subject matte. Review framing and edges.",
+    "parameters": [
+      "anchor",
+      "plate_width",
+      "plate_height",
+      "rotation",
+      "perspective",
+      "depth",
+      "font",
+      "color",
+      "accent",
+      "word_times",
+      "track_keys",
+      "keyword_index",
+      "entrance",
+      "opacity"
+    ],
+    "composition_rule": "Use a short exact phrase, retain punctuation and case. Avoid face coverage; where available use a subject matte or move into negative space. Do not repeat the same entry several cues in a row."
+  },
+  "silk-entry": {
+    "id": "silk-entry",
+    "title": "Silk Entry",
+    "family": "Smooth motion",
+    "layout": "stack",
+    "motion": "float",
+    "material": "ivory",
+    "font": "bold",
+    "anchor": [
+      0.66,
+      0.51
+    ],
+    "width": 0.58,
+    "height": 0.57,
+    "rotation": 0,
+    "perspective": 0,
+    "depth": 0,
+    "footage": "room",
+    "genres": [
+      "pop",
+      "rnb"
+    ],
+    "languages": [
+      "mn",
+      "en"
+    ],
+    "occlusion": false,
+    "purpose": "controlled easing on melodic phrases",
+    "timing": "Use supplied local word_times; anchor first word at or after zero. Short phrase entrance, hold, gentle exit. No speech transcription.",
+    "limitations": "2.5D homography, not solved 3D scene geometry. For tracked placement supply normalized track_keys. Occlusion requires an aligned subject matte. Review framing and edges.",
+    "parameters": [
+      "anchor",
+      "plate_width",
+      "plate_height",
+      "rotation",
+      "perspective",
+      "depth",
+      "font",
+      "color",
+      "accent",
+      "word_times",
+      "track_keys",
+      "keyword_index",
+      "entrance",
+      "opacity"
+    ],
+    "composition_rule": "Use a short exact phrase, retain punctuation and case. Avoid face coverage; where available use a subject matte or move into negative space. Do not repeat the same entry several cues in a row."
+  },
+  "spring-rail": {
+    "id": "spring-rail",
+    "title": "Spring Rail",
+    "family": "Smooth motion",
+    "layout": "rail",
+    "motion": "spring",
+    "material": "ivory",
+    "font": "bold",
+    "anchor": [
+      0.5,
+      0.72
+    ],
+    "width": 0.89,
+    "height": 0.24,
+    "rotation": 0,
+    "perspective": 0,
+    "depth": 0,
+    "footage": "stairs",
+    "genres": [
+      "pop",
+      "electronic"
+    ],
+    "languages": [
+      "mn",
+      "en"
+    ],
+    "occlusion": false,
+    "purpose": "controlled easing on melodic phrases",
+    "timing": "Use supplied local word_times; anchor first word at or after zero. Short phrase entrance, hold, gentle exit. No speech transcription.",
+    "limitations": "2.5D homography, not solved 3D scene geometry. For tracked placement supply normalized track_keys. Occlusion requires an aligned subject matte. Review framing and edges.",
+    "parameters": [
+      "anchor",
+      "plate_width",
+      "plate_height",
+      "rotation",
+      "perspective",
+      "depth",
+      "font",
+      "color",
+      "accent",
+      "word_times",
+      "track_keys",
+      "keyword_index",
+      "entrance",
+      "opacity"
+    ],
+    "composition_rule": "Use a short exact phrase, retain punctuation and case. Avoid face coverage; where available use a subject matte or move into negative space. Do not repeat the same entry several cues in a row."
+  },
+  "mercury": {
+    "id": "mercury",
+    "title": "Mercury Sweep",
+    "family": "Metallic luxury",
+    "layout": "wide",
+    "motion": "shine",
+    "material": "chrome",
+    "font": "speed",
+    "anchor": [
+      0.52,
+      0.38
+    ],
+    "width": 0.89,
+    "height": 0.36,
+    "rotation": -4,
+    "perspective": 0.1,
+    "depth": 5,
+    "footage": "shadow",
+    "genres": [
+      "rnb",
+      "rap"
+    ],
+    "languages": [
+      "mn",
+      "en"
+    ],
+    "occlusion": false,
+    "purpose": "restrained highlights with rich letter surfaces",
+    "timing": "Use supplied local word_times; anchor first word at or after zero. Short phrase entrance, hold, gentle exit. No speech transcription.",
+    "limitations": "2.5D homography, not solved 3D scene geometry. For tracked placement supply normalized track_keys. Occlusion requires an aligned subject matte. Review framing and edges.",
+    "parameters": [
+      "anchor",
+      "plate_width",
+      "plate_height",
+      "rotation",
+      "perspective",
+      "depth",
+      "font",
+      "color",
+      "accent",
+      "word_times",
+      "track_keys",
+      "keyword_index",
+      "entrance",
+      "opacity"
+    ],
+    "composition_rule": "Use a short exact phrase, retain punctuation and case. Avoid face coverage; where available use a subject matte or move into negative space. Do not repeat the same entry several cues in a row."
+  },
+  "gold-leaf": {
+    "id": "gold-leaf",
+    "title": "Gold Leaf",
+    "family": "Metallic luxury",
+    "layout": "margin",
+    "motion": "track",
+    "material": "gold",
+    "font": "serif",
+    "anchor": [
+      0.73,
+      0.51
+    ],
+    "width": 0.42,
+    "height": 0.62,
+    "rotation": 0,
+    "perspective": 0,
+    "depth": 0,
+    "footage": "shadow",
+    "genres": [
+      "rnb",
+      "ballad"
+    ],
+    "languages": [
+      "mn",
+      "en"
+    ],
+    "occlusion": false,
+    "purpose": "restrained highlights with rich letter surfaces",
+    "timing": "Use supplied local word_times; anchor first word at or after zero. Short phrase entrance, hold, gentle exit. No speech transcription.",
+    "limitations": "2.5D homography, not solved 3D scene geometry. For tracked placement supply normalized track_keys. Occlusion requires an aligned subject matte. Review framing and edges.",
+    "parameters": [
+      "anchor",
+      "plate_width",
+      "plate_height",
+      "rotation",
+      "perspective",
+      "depth",
+      "font",
+      "color",
+      "accent",
+      "word_times",
+      "track_keys",
+      "keyword_index",
+      "entrance",
+      "opacity"
+    ],
+    "composition_rule": "Use a short exact phrase, retain punctuation and case. Avoid face coverage; where available use a subject matte or move into negative space. Do not repeat the same entry several cues in a row."
+  },
+  "signal-drop": {
+    "id": "signal-drop",
+    "title": "Signal Drop",
+    "family": "Glitch",
+    "layout": "wide",
+    "motion": "glitch",
+    "material": "cyan",
+    "font": "mono",
+    "anchor": [
+      0.52,
+      0.69
+    ],
+    "width": 0.91,
+    "height": 0.25,
+    "rotation": 0,
+    "perspective": 0,
+    "depth": 0,
+    "footage": "neon",
+    "genres": [
+      "electronic",
+      "drill"
+    ],
+    "languages": [
+      "mn",
+      "en"
+    ],
+    "occlusion": false,
+    "purpose": "short digital disturbances at attacks",
+    "timing": "Use supplied local word_times; anchor first word at or after zero. Short phrase entrance, hold, gentle exit. No speech transcription.",
+    "limitations": "2.5D homography, not solved 3D scene geometry. For tracked placement supply normalized track_keys. Occlusion requires an aligned subject matte. Review framing and edges.",
+    "parameters": [
+      "anchor",
+      "plate_width",
+      "plate_height",
+      "rotation",
+      "perspective",
+      "depth",
+      "font",
+      "color",
+      "accent",
+      "word_times",
+      "track_keys",
+      "keyword_index",
+      "entrance",
+      "opacity"
+    ],
+    "composition_rule": "Use a short exact phrase, retain punctuation and case. Avoid face coverage; where available use a subject matte or move into negative space. Do not repeat the same entry several cues in a row."
+  },
+  "fracture-index": {
+    "id": "fracture-index",
+    "title": "Fracture Index",
+    "family": "Glitch",
+    "layout": "split",
+    "motion": "fracture",
+    "material": "ivory",
+    "font": "bold",
+    "anchor": [
+      0.52,
+      0.43
+    ],
+    "width": 0.83,
+    "height": 0.69,
+    "rotation": 0,
+    "perspective": 0,
+    "depth": 0,
+    "footage": "neon",
+    "genres": [
+      "rap",
+      "electronic"
+    ],
+    "languages": [
+      "mn",
+      "en"
+    ],
+    "occlusion": false,
+    "purpose": "short digital disturbances at attacks",
+    "timing": "Use supplied local word_times; anchor first word at or after zero. Short phrase entrance, hold, gentle exit. No speech transcription.",
+    "limitations": "2.5D homography, not solved 3D scene geometry. For tracked placement supply normalized track_keys. Occlusion requires an aligned subject matte. Review framing and edges.",
+    "parameters": [
+      "anchor",
+      "plate_width",
+      "plate_height",
+      "rotation",
+      "perspective",
+      "depth",
+      "font",
+      "color",
+      "accent",
+      "word_times",
+      "track_keys",
+      "keyword_index",
+      "entrance",
+      "opacity"
+    ],
+    "composition_rule": "Use a short exact phrase, retain punctuation and case. Avoid face coverage; where available use a subject matte or move into negative space. Do not repeat the same entry several cues in a row."
+  },
+  "cutout-passage": {
+    "id": "cutout-passage",
+    "title": "Cutout Passage",
+    "family": "Masked",
+    "layout": "stack",
+    "motion": "curtain",
+    "material": "amber",
+    "font": "bold",
+    "anchor": [
+      0.51,
+      0.44
+    ],
+    "width": 0.88,
+    "height": 0.65,
+    "rotation": 0,
+    "perspective": 0.08,
+    "depth": 0,
+    "footage": "green",
+    "genres": [
+      "rap",
+      "indie"
+    ],
+    "languages": [
+      "mn",
+      "en"
+    ],
+    "occlusion": true,
+    "purpose": "reveal through a deliberate edge or subject",
+    "timing": "Use supplied local word_times; anchor first word at or after zero. Short phrase entrance, hold, gentle exit. No speech transcription.",
+    "limitations": "2.5D homography, not solved 3D scene geometry. For tracked placement supply normalized track_keys. Occlusion requires an aligned subject matte. Review framing and edges.",
+    "parameters": [
+      "anchor",
+      "plate_width",
+      "plate_height",
+      "rotation",
+      "perspective",
+      "depth",
+      "font",
+      "color",
+      "accent",
+      "word_times",
+      "track_keys",
+      "keyword_index",
+      "entrance",
+      "opacity"
+    ],
+    "composition_rule": "Use a short exact phrase, retain punctuation and case. Avoid face coverage; where available use a subject matte or move into negative space. Do not repeat the same entry several cues in a row."
+  },
+  "portrait-reveal": {
+    "id": "portrait-reveal",
+    "title": "Portrait Reveal",
+    "family": "Masked",
+    "layout": "margin",
+    "motion": "wipe",
+    "material": "ivory",
+    "font": "bold",
+    "anchor": [
+      0.27,
+      0.47
+    ],
+    "width": 0.42,
+    "height": 0.64,
+    "rotation": 0,
+    "perspective": 0,
+    "depth": 0,
+    "footage": "room",
+    "genres": [
+      "pop",
+      "indie"
+    ],
+    "languages": [
+      "mn",
+      "en"
+    ],
+    "occlusion": false,
+    "purpose": "reveal through a deliberate edge or subject",
+    "timing": "Use supplied local word_times; anchor first word at or after zero. Short phrase entrance, hold, gentle exit. No speech transcription.",
+    "limitations": "2.5D homography, not solved 3D scene geometry. For tracked placement supply normalized track_keys. Occlusion requires an aligned subject matte. Review framing and edges.",
+    "parameters": [
+      "anchor",
+      "plate_width",
+      "plate_height",
+      "rotation",
+      "perspective",
+      "depth",
+      "font",
+      "color",
+      "accent",
+      "word_times",
+      "track_keys",
+      "keyword_index",
+      "entrance",
+      "opacity"
+    ],
+    "composition_rule": "Use a short exact phrase, retain punctuation and case. Avoid face coverage; where available use a subject matte or move into negative space. Do not repeat the same entry several cues in a row."
+  },
+  "film-breath": {
+    "id": "film-breath",
+    "title": "Film Breath",
+    "family": "Cinematic emotional",
+    "layout": "serif",
+    "motion": "breathe",
+    "material": "ivory",
+    "font": "serif",
+    "anchor": [
+      0.72,
+      0.63
+    ],
+    "width": 0.43,
+    "height": 0.39,
+    "rotation": 0,
+    "perspective": 0,
+    "depth": 0,
+    "footage": "shadow",
+    "genres": [
+      "ballad",
+      "indie"
+    ],
+    "languages": [
+      "mn",
+      "en"
+    ],
+    "occlusion": false,
+    "purpose": "leave breathing room and protect the face",
+    "timing": "Use supplied local word_times; anchor first word at or after zero. Short phrase entrance, hold, gentle exit. No speech transcription.",
+    "limitations": "2.5D homography, not solved 3D scene geometry. For tracked placement supply normalized track_keys. Occlusion requires an aligned subject matte. Review framing and edges.",
+    "parameters": [
+      "anchor",
+      "plate_width",
+      "plate_height",
+      "rotation",
+      "perspective",
+      "depth",
+      "font",
+      "color",
+      "accent",
+      "word_times",
+      "track_keys",
+      "keyword_index",
+      "entrance",
+      "opacity"
+    ],
+    "composition_rule": "Use a short exact phrase, retain punctuation and case. Avoid face coverage; where available use a subject matte or move into negative space. Do not repeat the same entry several cues in a row."
+  },
+  "after-hours": {
+    "id": "after-hours",
+    "title": "After Hours",
+    "family": "Cinematic emotional",
+    "layout": "rail",
+    "motion": "dissolve",
+    "material": "ivory",
+    "font": "serif",
+    "anchor": [
+      0.5,
+      0.83
+    ],
+    "width": 0.78,
+    "height": 0.16,
+    "rotation": 0,
+    "perspective": 0,
+    "depth": 0,
+    "footage": "neon",
+    "genres": [
+      "rnb",
+      "ballad"
+    ],
+    "languages": [
+      "mn",
+      "en"
+    ],
+    "occlusion": false,
+    "purpose": "leave breathing room and protect the face",
+    "timing": "Use supplied local word_times; anchor first word at or after zero. Short phrase entrance, hold, gentle exit. No speech transcription.",
+    "limitations": "2.5D homography, not solved 3D scene geometry. For tracked placement supply normalized track_keys. Occlusion requires an aligned subject matte. Review framing and edges.",
+    "parameters": [
+      "anchor",
+      "plate_width",
+      "plate_height",
+      "rotation",
+      "perspective",
+      "depth",
+      "font",
+      "color",
+      "accent",
+      "word_times",
+      "track_keys",
+      "keyword_index",
+      "entrance",
+      "opacity"
+    ],
+    "composition_rule": "Use a short exact phrase, retain punctuation and case. Avoid face coverage; where available use a subject matte or move into negative space. Do not repeat the same entry several cues in a row."
+  },
+  "brush-mark": {
+    "id": "brush-mark",
+    "title": "Brush Mark",
+    "family": "Handwritten brush",
+    "layout": "brush",
+    "motion": "stroke",
+    "material": "ivory",
+    "font": "serif",
+    "anchor": [
+      0.67,
+      0.53
+    ],
+    "width": 0.51,
+    "height": 0.51,
+    "rotation": -6,
+    "perspective": 0,
+    "depth": 0,
+    "footage": "room",
+    "genres": [
+      "indie",
+      "pop"
+    ],
+    "languages": [
+      "mn",
+      "en"
+    ],
+    "occlusion": false,
+    "purpose": "human, tactile emphasis without a fake handwriting font",
+    "timing": "Use supplied local word_times; anchor first word at or after zero. Short phrase entrance, hold, gentle exit. No speech transcription.",
+    "limitations": "2.5D homography, not solved 3D scene geometry. For tracked placement supply normalized track_keys. Occlusion requires an aligned subject matte. Review framing and edges.",
+    "parameters": [
+      "anchor",
+      "plate_width",
+      "plate_height",
+      "rotation",
+      "perspective",
+      "depth",
+      "font",
+      "color",
+      "accent",
+      "word_times",
+      "track_keys",
+      "keyword_index",
+      "entrance",
+      "opacity"
+    ],
+    "composition_rule": "Use a short exact phrase, retain punctuation and case. Avoid face coverage; where available use a subject matte or move into negative space. Do not repeat the same entry several cues in a row."
+  },
+  "chalk-note": {
+    "id": "chalk-note",
+    "title": "Chalk Note",
+    "family": "Handwritten brush",
+    "layout": "margin",
+    "motion": "write",
+    "material": "chalk",
+    "font": "serif",
+    "anchor": [
+      0.24,
+      0.47
+    ],
+    "width": 0.42,
+    "height": 0.64,
+    "rotation": 7,
+    "perspective": 0,
+    "depth": 0,
+    "footage": "stairs",
+    "genres": [
+      "indie",
+      "alternative"
+    ],
+    "languages": [
+      "mn",
+      "en"
+    ],
+    "occlusion": false,
+    "purpose": "human, tactile emphasis without a fake handwriting font",
+    "timing": "Use supplied local word_times; anchor first word at or after zero. Short phrase entrance, hold, gentle exit. No speech transcription.",
+    "limitations": "2.5D homography, not solved 3D scene geometry. For tracked placement supply normalized track_keys. Occlusion requires an aligned subject matte. Review framing and edges.",
+    "parameters": [
+      "anchor",
+      "plate_width",
+      "plate_height",
+      "rotation",
+      "perspective",
+      "depth",
+      "font",
+      "color",
+      "accent",
+      "word_times",
+      "track_keys",
+      "keyword_index",
+      "entrance",
+      "opacity"
+    ],
+    "composition_rule": "Use a short exact phrase, retain punctuation and case. Avoid face coverage; where available use a subject matte or move into negative space. Do not repeat the same entry several cues in a row."
+  },
+  "split-poster": {
+    "id": "split-poster",
+    "title": "Split Poster",
+    "family": "Editorial",
+    "layout": "split",
+    "motion": "cascade",
+    "material": "amber",
+    "font": "speed",
+    "anchor": [
+      0.51,
+      0.47
+    ],
+    "width": 0.91,
+    "height": 0.66,
+    "rotation": 0,
+    "perspective": 0,
+    "depth": 0,
+    "footage": "green",
+    "genres": [
+      "rap",
+      "pop"
+    ],
+    "languages": [
+      "mn",
+      "en"
+    ],
+    "occlusion": false,
+    "purpose": "strong hierarchy with deliberate negative space",
+    "timing": "Use supplied local word_times; anchor first word at or after zero. Short phrase entrance, hold, gentle exit. No speech transcription.",
+    "limitations": "2.5D homography, not solved 3D scene geometry. For tracked placement supply normalized track_keys. Occlusion requires an aligned subject matte. Review framing and edges.",
+    "parameters": [
+      "anchor",
+      "plate_width",
+      "plate_height",
+      "rotation",
+      "perspective",
+      "depth",
+      "font",
+      "color",
+      "accent",
+      "word_times",
+      "track_keys",
+      "keyword_index",
+      "entrance",
+      "opacity"
+    ],
+    "composition_rule": "Use a short exact phrase, retain punctuation and case. Avoid face coverage; where available use a subject matte or move into negative space. Do not repeat the same entry several cues in a row."
+  }
+}

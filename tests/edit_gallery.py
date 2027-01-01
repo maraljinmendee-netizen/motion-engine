@@ -10,7 +10,7 @@ from motion import director, filters, typekit, project
 js = """
 const assert=require('node:assert/strict'),fs=require('fs'),make=require('./site/brief.js')
 const data=JSON.parse(fs.readFileSync('site/catalog.js','utf8').trim().slice('const catalog = '.length,-1))
-assert.equal(make(data),fs.readFileSync('START_HERE.txt','utf8').trim())
+assert.equal(make(data),fs.readFileSync('prompts/legacy-start.txt','utf8').trim())
 let entries=[]
 for(const item of data){
  for(const ratio of ['16:9','9:16','1:1']){
@@ -30,7 +30,7 @@ rows = json.loads(subprocess.check_output(["node", "-e", js], cwd=root))
 registry = {
     "Templates": director.TEMPLATES,
     "Effects": filters.FX,
-    "Typography": typekit.STYLES,
+    "Typography": {k:v for k,v in typekit.STYLES.items() if k not in typekit.type04.REGISTRY},
     "Motion": {**filters.MOTION, **filters.TIME},
     "Transitions": filters.CUTS,
     "Grades": filters.LOOKS,

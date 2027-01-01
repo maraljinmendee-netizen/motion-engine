@@ -1,0 +1,53 @@
+{
+  "width": 640,
+  "height": 360,
+  "fps": 24,
+  "duration": 6,
+  "clips": [
+    {
+      "kind": "video",
+      "source": "source/neon.mp4",
+      "start": 0,
+      "end": 6,
+      "layer": 0
+    },
+    {
+      "kind": "text",
+      "typography": "fracture-index",
+      "text": "TRUE SOUND",
+      "start": 0,
+      "end": 3,
+      "layer": 20,
+      "word_times": [
+        0.0,
+        0.35
+      ],
+      "seed": 17,
+      "anchor": [
+        0.72,
+        0.72
+      ],
+      "plate_width": 0.5,
+      "plate_height": 0.38
+    },
+    {
+      "kind": "text",
+      "typography": "fracture-index",
+      "text": "BEGIN TODAY",
+      "start": 3,
+      "end": 6,
+      "layer": 20,
+      "word_times": [
+        0.0,
+        0.35
+      ],
+      "seed": 17,
+      "anchor": [
+        0.72,
+        0.72
+      ],
+      "plate_width": 0.5,
+      "plate_height": 0.38
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "width": 640,
+  "height": 360,
+  "fps": 24,
+  "duration": 6,
+  "clips": [
+    {
+      "kind": "video",
+      "source": "source/shadow.mp4",
+      "start": 0,
+      "end": 6,
+      "layer": 0
+    },
+    {
+      "kind": "text",
+      "typography": "gold-leaf",
+      "text": "ӨНГӨРСӨН МӨЧ",
+      "start": 0,
+      "end": 3,
+      "layer": 20,
+      "word_times": [
+        0.0,
+        0.35
+      ],
+      "seed": 15
+    },
+    {
+      "kind": "text",
+      "typography": "gold-leaf",
+      "text": "ҮҮР ЦАЙТАЛ",
+      "start": 3,
+      "end": 6,
+      "layer": 20,
+      "word_times": [
+        0.0,
+        0.35
+      ],
+      "seed": 15
+    }
+  ]
+}

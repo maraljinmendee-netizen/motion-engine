@@ -1,3 +1,6 @@
+# MOTION EDIT v0.4
+Start with docs/EDIT04.md and START_HERE.txt. New styles are in site/typography/registry.json. Use provided footage, exact lyrics and reviewed subject mattes; do not generate substitute people. Legacy direction and commands remain below.
+
 # MOTION EDIT 0.3
 For footage, captions and lyric videos, start with docs/EDIT.md, the structured recipe in the copied brief and the edit command. The plan command is for optional procedural studies. Apply direction, language and story judgment when revising the generated timeline. Use short instrumentals or licensed inputs for tests. Do not claim a transcript without listening and checking it.
 

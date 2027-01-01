@@ -62,6 +62,10 @@ def validate(p, root=None):
             raise ValueError(f"Unknown style: {c.get('style')}")
         elif kind in ("video", "image"):
             local(c.get("source"))
+            if "matte_source" in c:
+                if kind != "video":
+                    raise ValueError("matte_source requires video")
+                local(c["matte_source"])
             finite(c.get("source_start", 0), "source_start", 0)
         elif kind == "text":
             if not isinstance(c.get("text"), str) or not c["text"]:

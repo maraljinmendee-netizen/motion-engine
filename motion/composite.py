@@ -90,6 +90,8 @@ def check(c, p, finite):
     if "typography" in c:
         if c.get("kind") != "text" or c["typography"] not in typekit.STYLES:
             raise ValueError("Unknown typography")
+        if c["typography"] in typekit.type04.REGISTRY:
+            typekit.type04.check(c, finite)
         if c.get("align", "center") not in ("left", "center", "right"):
             raise ValueError("Invalid alignment")
         finite(c.get("tracking", 0), "tracking", -0.05, 0.5)

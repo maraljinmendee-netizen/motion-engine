@@ -1,0 +1,53 @@
+{
+  "width": 640,
+  "height": 360,
+  "fps": 24,
+  "duration": 6,
+  "clips": [
+    {
+      "kind": "video",
+      "source": "source/room.mp4",
+      "start": 0,
+      "end": 6,
+      "layer": 0
+    },
+    {
+      "kind": "text",
+      "typography": "glyph-assembly",
+      "text": "ӨӨРИЙН ХЭМНЭЛ",
+      "start": 0,
+      "end": 3,
+      "layer": 20,
+      "word_times": [
+        0.0,
+        0.35
+      ],
+      "seed": 8,
+      "color": "#20252b",
+      "anchor": [
+        0.72,
+        0.51
+      ],
+      "plate_width": 0.44
+    },
+    {
+      "kind": "text",
+      "typography": "glyph-assembly",
+      "text": "ӨРГӨН ТЭНГЭР",
+      "start": 3,
+      "end": 6,
+      "layer": 20,
+      "word_times": [
+        0.0,
+        0.35
+      ],
+      "seed": 8,
+      "color": "#20252b",
+      "anchor": [
+        0.72,
+        0.51
+      ],
+      "plate_width": 0.44
+    }
+  ]
+}

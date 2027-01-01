@@ -1,0 +1,54 @@
+{
+  "width": 640,
+  "height": 360,
+  "fps": 24,
+  "duration": 6,
+  "clips": [
+    {
+      "kind": "video",
+      "source": "source/room.mp4",
+      "start": 0,
+      "end": 6,
+      "layer": 0
+    },
+    {
+      "kind": "text",
+      "typography": "street-stamp",
+      "text": "UNTIL DAWN",
+      "start": 0,
+      "end": 3,
+      "layer": 20,
+      "word_times": [
+        0.0,
+        0.35
+      ],
+      "seed": 10,
+      "color": "#20252b",
+      "anchor": [
+        0.76,
+        0.53
+      ],
+      "plate_width": 0.37
+    },
+    {
+      "kind": "text",
+      "typography": "street-stamp",
+      "text": "A MOMENT GONE",
+      "start": 3,
+      "end": 6,
+      "layer": 20,
+      "word_times": [
+        0.0,
+        0.35,
+        0.7
+      ],
+      "seed": 10,
+      "color": "#20252b",
+      "anchor": [
+        0.76,
+        0.53
+      ],
+      "plate_width": 0.37
+    }
+  ]
+}

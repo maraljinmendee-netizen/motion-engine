@@ -1,0 +1,51 @@
+{
+  "width": 640,
+  "height": 360,
+  "fps": 24,
+  "duration": 6,
+  "clips": [
+    {
+      "kind": "video",
+      "source": "source/green.mp4",
+      "start": 0,
+      "end": 6,
+      "layer": 0
+    },
+    {
+      "kind": "text",
+      "typography": "diagonal-pressure",
+      "text": "ҮҮР ЦАЙХАД",
+      "start": 0,
+      "end": 3,
+      "layer": 20,
+      "word_times": [
+        0.0,
+        0.35
+      ],
+      "seed": 9,
+      "anchor": [
+        0.53,
+        0.32
+      ],
+      "plate_height": 0.42
+    },
+    {
+      "kind": "text",
+      "typography": "diagonal-pressure",
+      "text": "ӨӨР ӨНГӨ",
+      "start": 3,
+      "end": 6,
+      "layer": 20,
+      "word_times": [
+        0.0,
+        0.35
+      ],
+      "seed": 9,
+      "anchor": [
+        0.53,
+        0.32
+      ],
+      "plate_height": 0.42
+    }
+  ]
+}

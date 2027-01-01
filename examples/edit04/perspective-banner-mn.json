@@ -1,0 +1,65 @@
+{
+  "width": 640,
+  "height": 360,
+  "fps": 24,
+  "duration": 6,
+  "clips": [
+    {
+      "kind": "video",
+      "source": "source/stairs.mp4",
+      "start": 0,
+      "end": 6,
+      "layer": 0
+    },
+    {
+      "kind": "text",
+      "typography": "perspective-banner",
+      "text": "ӨӨР ӨНГӨ",
+      "start": 0,
+      "end": 3,
+      "layer": 20,
+      "word_times": [
+        0.0,
+        0.35
+      ],
+      "seed": 4,
+      "color": "#20252b",
+      "anchor": [
+        0.73,
+        0.29
+      ],
+      "plate_width": 0.48,
+      "plate_height": 0.4,
+      "perspective": 0.16
+    },
+    {
+      "kind": "text",
+      "typography": "perspective-banner",
+      "text": "ҮҮР ЦАЙХАД",
+      "start": 3,
+      "end": 6,
+      "layer": 20,
+      "word_times": [
+        0.0,
+        0.35
+      ],
+      "seed": 4,
+      "color": "#20252b",
+      "anchor": [
+        0.73,
+        0.29
+      ],
+      "plate_width": 0.48,
+      "plate_height": 0.4,
+      "perspective": 0.16
+    },
+    {
+      "kind": "video",
+      "source": "source/stairs.mp4",
+      "start": 0,
+      "end": 6,
+      "layer": 40,
+      "matte_source": "mattes/stairs.mkv"
+    }
+  ]
+}

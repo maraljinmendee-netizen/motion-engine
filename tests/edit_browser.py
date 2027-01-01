@@ -37,7 +37,7 @@ with sync_playwright() as pw:
     p.on("pageerror", lambda e: errors.append(str(e)))
     import json
 
-    p.goto(url + "site/")
+    p.goto(url + "site/classic.html")
     p.set_default_timeout(8000)
     assert p.locator(".frame").count() == 148
     p.evaluate("document.fonts.ready")

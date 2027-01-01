@@ -1,0 +1,52 @@
+{
+  "width": 640,
+  "height": 360,
+  "fps": 24,
+  "duration": 6,
+  "clips": [
+    {
+      "kind": "video",
+      "source": "source/green.mp4",
+      "start": 0,
+      "end": 6,
+      "layer": 0
+    },
+    {
+      "kind": "text",
+      "typography": "redaction",
+      "text": "MY OWN WAY",
+      "start": 0,
+      "end": 3,
+      "layer": 20,
+      "word_times": [
+        0.0,
+        0.35,
+        0.7
+      ],
+      "seed": 11,
+      "anchor": [
+        0.5,
+        0.3
+      ],
+      "plate_height": 0.26
+    },
+    {
+      "kind": "text",
+      "typography": "redaction",
+      "text": "BEYOND CLOUDS",
+      "start": 3,
+      "end": 6,
+      "layer": 20,
+      "word_times": [
+        0.0,
+        0.35
+      ],
+      "seed": 11,
+      "anchor": [
+        0.5,
+        0.3
+      ],
+      "plate_height": 0.26
+    }
+  ]
+}

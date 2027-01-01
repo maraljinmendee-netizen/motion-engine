@@ -1,0 +1,54 @@
+{
+  "width": 640,
+  "height": 360,
+  "fps": 24,
+  "duration": 6,
+  "clips": [
+    {
+      "kind": "video",
+      "source": "source/stairs.mp4",
+      "start": 0,
+      "end": 6,
+      "layer": 0
+    },
+    {
+      "kind": "text",
+      "typography": "chalk-note",
+      "text": "OPEN SKY",
+      "start": 0,
+      "end": 3,
+      "layer": 20,
+      "word_times": [
+        0.0,
+        0.35
+      ],
+      "seed": 23,
+      "color": "#20252b",
+      "anchor": [
+        0.23,
+        0.65
+      ],
+      "plate_width": 0.36
+    },
+    {
+      "kind": "text",
+      "typography": "chalk-note",
+      "text": "MY OWN RHYTHM",
+      "start": 3,
+      "end": 6,
+      "layer": 20,
+      "word_times": [
+        0.0,
+        0.35,
+        0.7
+      ],
+      "seed": 23,
+      "color": "#20252b",
+      "anchor": [
+        0.23,
+        0.65
+      ],
+      "plate_width": 0.36
+    }
+  ]
+}

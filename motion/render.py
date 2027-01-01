@@ -229,6 +229,10 @@ def prepare(p, root, temp):
             cache[i] = VideoReader(
                 c, root / c["source"], p["width"], p["height"], p["fps"]
             )
+            if c.get("matte_source"):
+                cache["matte", i] = VideoReader(
+                    c, root / c["matte_source"], p["width"], p["height"], p["fps"]
+                )
         elif kind == "image":
             if c["source"] in stills:
                 cache[i] = stills[c["source"]]
@@ -274,6 +278,9 @@ def frame(p, t, analysis, cache, master_time=None, group=False):
         enumerate(p["clips"]), key=lambda item: (item[1].get("layer", 0), item[0])
     ):
         if t >= c["end"] and cache.get(("ended", i)) is None:
+            matte_reader = cache.pop(("matte", i), None)
+            if matte_reader:
+                matte_reader.close()
             item = cache.pop(i, None)
             if isinstance(item, VideoReader):
                 item.close()
@@ -309,7 +316,11 @@ def frame(p, t, analysis, cache, master_time=None, group=False):
                 img = Image.fromarray(arr, "HSV").convert("RGB")
         elif kind == "video":
             sample = composite.value_at(c.get("time_map"), local, local)
-            img = cache[i].get(int(sample * p["fps"] + 1e-6))
+            ix = int(sample * p["fps"] + 1e-6)
+            img = cache[i].get(ix)
+            if c.get("matte_source"):
+                img = img.convert("RGBA")
+                img.putalpha(cache["matte", i].get(ix).convert("L"))
         elif kind == "text" and "typography" in c:
             img = typekit.draw_type(w, h, c, local, f)
         elif kind == "adjustment":

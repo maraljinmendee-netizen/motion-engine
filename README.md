@@ -1,3 +1,11 @@
+# MOTION EDIT v0.4 — Type Lab
+
+[Open the live typography lab](https://maraljinmendee-netizen.github.io/motion-engine/site/) · [Footage-first guide](docs/EDIT04.md) · [Master prompt](START_HERE.txt) · [Registry](site/typography/registry.json) · [Real footage provenance](examples/edit04/PROVENANCE.md)
+
+25 new designs with bilingual renders; optional recurrent alpha video matting; existing editing features retained. This is a partial milestone toward the 100-design goal, not completion of that target. See the guide for limitations and execution.
+
+## Prior releases
+
 # MOTION EDIT 0.3
 
 [Open the editing library](https://maraljinmendee-netizen.github.io/motion-engine/site/) · [Copy the master brief](START_HERE.txt) · [Install and edit](docs/EDIT.md) · [Download ZIP](https://github.com/maraljinmendee-netizen/motion-engine/archive/refs/heads/main.zip) · [Cloud notebook](https://colab.research.google.com/github/maraljinmendee-netizen/motion-engine/blob/main/MOTION.ipynb)

@@ -325,7 +325,7 @@ def build(song, media, recipe, root, srt=None, lyrics=None, cues=None):
     fps = r.get("fps", 24)
     if type(fps) is not int or not 1 <= fps <= 60:
         raise ValueError("Expected fps in 1..60")
-    if r.get("language", "both") not in ("mn", "en", "both", "none"):
+    if r.get("language", "both") not in ("mn", "en", "both", "mixed", "none"):
         raise ValueError("Unknown language direction")
     if not media and (
         not r["order"]
@@ -340,6 +340,8 @@ def build(song, media, recipe, root, srt=None, lyrics=None, cues=None):
     def rel(p):
         return Path(os.path.relpath(Path(p).resolve(), root)).as_posix()
 
+    if r.get("footage_only") and not media:
+        raise ValueError("Supply user footage with --media for footage-only editing")
     bin = media or PLATES
     paths = [Path(src) for src in bin]
     videos = {
@@ -500,9 +502,35 @@ def build(song, media, recipe, root, srt=None, lyrics=None, cues=None):
             dict(text=s, start=u, end=v) for s, u, v in zip(lines, edges, edges[1:])
         ]
     if r.get("language") != "none" and r["typography"]:
+        from . import type04
+
+        recent = []
         for i, cue in enumerate(cues or []):
             length = cue["end"] - cue["start"]
             words = cue["text"].split()
+            chosen = pick("typography", i)
+            if r.get("typography_auto") or any(
+                k in type04.REGISTRY for k in r["typography"]
+            ):
+                strength = audio.at(a, (cue["start"] + cue["end"]) / 2)["rms"]
+                boxes = r.get("subject_boxes", [])
+                box = next(
+                    (q["bbox"] for q in boxes if q["start"] <= cue["start"] < q["end"]),
+                    None,
+                )
+                chosen = (
+                    type04.choose(
+                        cue["text"],
+                        r["typography"],
+                        strength,
+                        r.get("mood", "neutral"),
+                        box,
+                        recent[-3:],
+                        r.get("genre"),
+                    )
+                    or chosen
+                )
+                recent.append(chosen)
             p["clips"].append(
                 dict(
                     dict(
@@ -511,11 +539,40 @@ def build(song, media, recipe, root, srt=None, lyrics=None, cues=None):
                         position="bottom",
                         accent=r["accent"],
                         seed=seed + i,
-                        typography=pick("typography", i),
+                        typography=chosen,
                         fade_out=min(length * 0.12, 0.16),
                         word_times=[j * length / len(words) for j in range(len(words))],
                     ),
                     **cue,
                 )
             )
+    matte_map = r.get("matte_sources", {})
+    if matte_map:
+        for shot in [c for c in p["clips"] if c.get("kind") == "video"]:
+            source = (root / shot["source"]).resolve()
+            match = next(
+                (v for k, v in matte_map.items() if Path(k).resolve() == source), None
+            )
+            if match and any(
+                c.get("kind") == "text"
+                and type04.REGISTRY.get(c.get("typography"), {}).get("occlusion")
+                and c["start"] < shot["end"]
+                and c["end"] > shot["start"]
+                for c in p["clips"]
+            ):
+                # Only use this in reviewed shots with identical source trim, timing and transforms.
+                # Prefer matte compositing by hand when a crossfade has overlapping shots.
+                import copy
+
+                if shot.get("transition") or any(
+                    other is not shot
+                    and other.get("kind") == "video"
+                    and other["start"] < shot["end"]
+                    and other["end"] > shot["start"]
+                    for other in p["clips"]
+                ):
+                    continue
+                foreground = copy.deepcopy(shot)
+                foreground.update(layer=95, matte_source=rel(match))
+                p["clips"].append(foreground)
     return project.validate(p, root)

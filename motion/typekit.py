@@ -46,6 +46,11 @@ STYLES = {
 }
 
 
+from . import type04
+
+STYLES.update(type04.DESCRIPTIONS)
+
+
 @lru_cache(maxsize=12)
 def charset(path):
     with TTFont(path, lazy=True) as font:
@@ -119,6 +124,8 @@ def layout(text, path, size, width, height, spacing, leading):
 
 def draw_type(w, h, c, t, features):
     style = c["typography"]
+    if style in type04.REGISTRY:
+        return type04.draw(w, h, c, t, features)
     text = unicodedata.normalize("NFC", c["text"]).strip()
     if not text:
         raise ValueError("Empty caption")

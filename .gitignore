@@ -8,3 +8,7 @@ work/
 .env
 *.key
 *.pem
+
+# Demo source footage and matte data are reconstructed locally; do not publish raw stock.
+/examples/edit04/source/
+/examples/edit04/mattes/

@@ -69,6 +69,8 @@ def bundle(source, dest):
         for c in clips:
             if "source" in c:
                 refs.append((c, "source"))
+            if "matte_source" in c:
+                refs.append((c, "matte_source"))
             visit(c.get("children", []))
 
     visit(p["clips"] + p.get("audio_tracks", []))

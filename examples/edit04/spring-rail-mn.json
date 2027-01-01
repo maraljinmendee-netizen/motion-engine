@@ -1,0 +1,53 @@
+{
+  "width": 640,
+  "height": 360,
+  "fps": 24,
+  "duration": 6,
+  "clips": [
+    {
+      "kind": "video",
+      "source": "source/stairs.mp4",
+      "start": 0,
+      "end": 6,
+      "layer": 0
+    },
+    {
+      "kind": "text",
+      "typography": "spring-rail",
+      "text": "ӨРГӨН ТЭНГЭР",
+      "start": 0,
+      "end": 3,
+      "layer": 20,
+      "word_times": [
+        0.0,
+        0.35
+      ],
+      "seed": 13,
+      "color": "#20252b",
+      "anchor": [
+        0.72,
+        0.79
+      ],
+      "plate_width": 0.44
+    },
+    {
+      "kind": "text",
+      "typography": "spring-rail",
+      "text": "ӨӨРИЙН ХЭМНЭЛ",
+      "start": 3,
+      "end": 6,
+      "layer": 20,
+      "word_times": [
+        0.0,
+        0.35
+      ],
+      "seed": 13,
+      "color": "#20252b",
+      "anchor": [
+        0.72,
+        0.79
+      ],
+      "plate_width": 0.44
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "width": 640,
+  "height": 360,
+  "fps": 24,
+  "duration": 6,
+  "clips": [
+    {
+      "kind": "video",
+      "source": "source/room.mp4",
+      "start": 0,
+      "end": 6,
+      "layer": 0
+    },
+    {
+      "kind": "text",
+      "typography": "portrait-reveal",
+      "text": "AT FIRST LIGHT",
+      "start": 0,
+      "end": 3,
+      "layer": 20,
+      "word_times": [
+        0.0,
+        0.35,
+        0.7
+      ],
+      "seed": 19,
+      "color": "#20252b",
+      "anchor": [
+        0.21,
+        0.52
+      ],
+      "plate_width": 0.34
+    },
+    {
+      "kind": "text",
+      "typography": "portrait-reveal",
+      "text": "ANOTHER COLOR",
+      "start": 3,
+      "end": 6,
+      "layer": 20,
+      "word_times": [
+        0.0,
+        0.35
+      ],
+      "seed": 19,
+      "color": "#20252b",
+      "anchor": [
+        0.21,
+        0.52
+      ],
+      "plate_width": 0.34
+    }
+  ]
+}

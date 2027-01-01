@@ -1,0 +1,69 @@
+{
+  "width": 960,
+  "height": 540,
+  "fps": 24,
+  "duration": 6,
+  "clips": [
+    {
+      "kind": "video",
+      "source": "source/stairs.mp4",
+      "start": 0,
+      "end": 6,
+      "layer": 0
+    },
+    {
+      "kind": "text",
+      "typography": "floor-inscription",
+      "text": "ӨӨРИЙН ЗАМ",
+      "start": 0,
+      "end": 3,
+      "layer": 20,
+      "word_times": [
+        0.0,
+        0.35
+      ],
+      "seed": 1,
+      "anchor": [
+        0.77,
+        0.75
+      ],
+      "plate_width": 0.31,
+      "plate_height": 0.39,
+      "perspective": 0.3,
+      "rotation": -6,
+      "color": "#282c33"
+    },
+    {
+      "kind": "text",
+      "typography": "floor-inscription",
+      "text": "ҮҮЛСИЙН ЦААНА",
+      "start": 3,
+      "end": 6,
+      "layer": 20,
+      "word_times": [
+        0.0,
+        0.35
+      ],
+      "seed": 1,
+      "anchor": [
+        0.77,
+        0.75
+      ],
+      "plate_width": 0.31,
+      "plate_height": 0.39,
+      "perspective": 0.3,
+      "rotation": -6,
+      "color": "#282c33"
+    },
+    {
+      "kind": "video",
+      "source": "source/stairs.mp4",
+      "start": 0,
+      "end": 6,
+      "layer": 40,
+      "matte_source": "mattes/stairs.mkv"
+    }
+  ],
+  "audio": "../edit/source/nightshift.m4a",
+  "audio_offset": 24.6
+}

@@ -1,0 +1,15 @@
+{
+    "programs": [
+
+    ],
+    "stream_groups": [
+
+    ],
+    "streams": [
+        {
+            "codec_name": "qtrle",
+            "pix_fmt": "argb",
+            "duration": "2.000000"
+        }
+    ]
+}

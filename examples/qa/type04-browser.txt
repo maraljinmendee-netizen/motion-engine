@@ -1,0 +1,2 @@
+PASS: 25 cards, real video playback, before/after, English, family, favorites, multi-selection, prompt, clipboard, matte playback, responsive mobile, zero JS errors.
+148 catalog entries, 444 recipe checks, all template briefs and film references passed.

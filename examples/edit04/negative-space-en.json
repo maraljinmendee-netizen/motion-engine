@@ -1,0 +1,42 @@
+{
+  "width": 640,
+  "height": 360,
+  "fps": 24,
+  "duration": 6,
+  "clips": [
+    {
+      "kind": "video",
+      "source": "source/shadow.mp4",
+      "start": 0,
+      "end": 6,
+      "layer": 0
+    },
+    {
+      "kind": "text",
+      "typography": "negative-space",
+      "text": "A MOMENT GONE",
+      "start": 0,
+      "end": 3,
+      "layer": 20,
+      "word_times": [
+        0.0,
+        0.35,
+        0.7
+      ],
+      "seed": 5
+    },
+    {
+      "kind": "text",
+      "typography": "negative-space",
+      "text": "UNTIL DAWN",
+      "start": 3,
+      "end": 6,
+      "layer": 20,
+      "word_times": [
+        0.0,
+        0.35
+      ],
+      "seed": 5
+    }
+  ]
+}

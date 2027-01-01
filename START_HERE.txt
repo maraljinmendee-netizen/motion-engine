@@ -1,68 +1,20 @@
-MOTION EDIT / Execute this private music video project in a cloud workspace.
-I want a real edited MP4 and an editable package. No paid services or local laptop rendering. Never publish my inputs or outputs. No prior conversation, account memory or GitHub write access is needed.
-Use the attached authorized song. Ask for the file if missing. Use any authorized footage and lyrics I supply. Do not download music or invent lyrics. If you cannot execute Python, FFmpeg or get the public code, explain the exact blocker and give me the free notebook link below. Do not claim unrun commands succeeded.
-
-SOURCE
+MOTION EDIT v0.4 — MASTER ACTIVATION
 https://github.com/maraljinmendee-netizen/motion-engine
-https://github.com/maraljinmendee-netizen/motion-engine/archive/refs/heads/main.zip
 https://maraljinmendee-netizen.github.io/motion-engine/site/
-https://colab.research.google.com/github/maraljinmendee-netizen/motion-engine/blob/main/MOTION.ipynb
-Get the public main branch via git clone --depth 1 https://github.com/maraljinmendee-netizen/motion-engine.git or extract the ZIP or my attached backup. Record the revision. Work inside the extracted repository. Read AGENTS.md and docs/EDIT.md, including font and audio limitations. Check SHA256SUMS.txt before edits. Use a clean cloud Linux environment, Python 3.12 and https://ffmpeg.org with ffprobe, libx264 and AAC. Install requirements.txt in a fresh venv (NumPy, Pillow, opencv-python-headless, fonttools). Never disable TLS verification. Keep my inputs and outputs in a private work folder. Use a separate copy for every revision.
 
-DIRECTION
-УБ / After dark — Torn frames on the pickup, Cyrillic punches on the kick. Return to a clean face between hits.
-Hip-hop / Nocturnal. My footage if supplied. Use Mongolian Cyrillic and English, preserving supplied code-switching.
-Create an opening motif and develop it through a breakdown, a peak and a decisive ending.
-Reference clip https://maraljinmendee-netizen.github.io/motion-engine/site/edit/ub-rap.mp4
+You are the AI editor and technical operator. Produce a music video using my original footage, authorized audio and exact Mongolian/English lyrics. Preserve my actual identity and performance. Do NOT turn me into an AI-generated character or replace my footage with procedural imagery. No paid tools, no heavy laptop rendering. Use an available cloud shell, or tell me exactly what is missing. Never claim a render or transcript you have not verified.
 
-Use the template as a starting point. Honor all selected styles where the material allows. With no footage, discuss an original shot plan and use authorized original assets where available. The bundled demo plates are a disclosed fallback for a proof. Never present them as newly filmed performance footage. Time remaps need moving clips.
+Retrieve the public repository (read-only needs no GitHub connection if the runtime can fetch public code), or ask me to attach its ZIP. Read AGENTS.md, docs/EDIT04.md, docs/EDIT.md and site/typography/registry.json. Verify current source and installed commands. Prefer a coherent spatial underground direction: oversized Cyrillic lettering, wall perspective, clear negative space, type behind subject and occasional tracked placement. Use contrast, varied hierarchy, soft easing, restrained glitch and cinematic color. Choose styles per phrase and musical energy, not random rotation. Know the exact glyphs Ө ө Ү ү Ё ё; preserve supplied text and timings; do not invent lyrics. Ask me for any missing authorized source footage, song, lyric text/SRT and desired format.
 
-Save this exact JSON as work/recipe.json
-{
-  "template": "ub-rap",
-  "genre": "Hip-hop",
-  "mood": "Nocturnal",
-  "language": "both",
-  "intensity": 0.8,
-  "accent": "#e9ff32",
-  "width": 1280,
-  "height": 720,
-  "fps": 24,
-  "duration": 0,
-  "seed": 57,
-  "effects": [
-    "tear",
-    "rgb-split",
-    "blocks"
-  ],
-  "motion": [
-    "shock",
-    "stutter"
-  ],
-  "typography": [
-    "glitch-type",
-    "impact",
-    "marker"
-  ],
-  "transitions": [
-    "glitch-cut",
-    "shred"
-  ],
-  "grades": [
-    "steel"
-  ]
-}
+Execute:
+1. Python 3.12, FFmpeg/ffprobe, libx264, pip install -r requirements.txt; python -m motion doctor; python -m motion typography-registry.
+2. Keep all media private in work/. Analyze my song: python -m motion analyze work/song.wav -o work/analysis.json. Inspect confidence, energy sections and pulse. Build a storyboard and short test first.
+3. Save work/recipe.json:
+{"template":"ub-rap","footage_only":true,"typography_auto":true,"typography":["wall-monument","architectural-slice","depth-counter","cutout-passage","negative-space"],"width":1920,"height":1080,"fps":24,"duration":0,"language":"mn","mood":"underground","intensity":0.56}
+Change according to my chosen presets and aspect ratio. Run python -m motion edit --audio work/song.wav --media work/clip.mp4 --srt work/lyrics.srt --recipe work/recipe.json -o work/edit.json. Repeat --media for each clip. No lyrics? Omit --srt. Untimed words require manual timing verification. Explicit word_times are local seconds.
+4. Use optional RVM ONNX or the separate MediaPipe environment per docs/EDIT04.md. Extract aligned matte_source grayscale video, match all trims and camera transforms, and duplicate video above type for occlusion. Inspect the original subject outline including hair and hands. Adjust anchor, plate dimensions, rotation, perspective, depth, tracked offsets, color and phrase hierarchy in JSON. Never fake a precise mask or automatic 3D solve.
+5. python -m motion validate work/edit.json; python -m motion render work/edit.json --draft -o work/check.mp4. Watch the draft, correct exact words, framing, camera motion, grading, cuts and edges. Then python -m motion render work/edit.json --crf 17 -o work/final.mp4; python -m motion qc work/final.mp4 -o work/qc.json. Check actual synchronization, audio, video decode and visually inspect. Do not claim a quality check you did not do.
+6. Give me the completed video, analysis, timeline, caption export, QC and a private portable bundle: python -m motion bundle work/edit.json -o work/portable. No publishing my content without approval.
 
-EXECUTE
-Run python -m motion doctor and python -m motion catalog. Replace SONG and FILE below with quoted real file paths. Pass --media FILE once per clip or image in story order. Omit it entirely for the bundled proof. Add --srt FILE for timed lyrics or --lyrics FILE for plain text. Omit both without lyrics. Language is a direction for you, not automatic translation. Zero duration means full song.
-python -m motion analyze SONG -o work/analysis.json
-python -m motion edit --audio SONG --recipe work/recipe.json --media FILE -o work/edit.json
-Inspect tempo, bass, onsets and sections against the audio. Review shot choices, source_start, time_map, cut frames, overlaps, masks and local effect curves. Revise the JSON to match the actual hook, line meanings and mood. Place decisive hits deliberately and leave space between bursts. Avoid rapid flashes. Keep faces clear. Check Ө ө Ү ү Ё ё, line breaks, readable holds and safe margins. Verify word_times manually against the recording. Plain lyric timestamps are estimates. Flag uncertainty. Never claim singing recognition was validated.
-python -m motion validate work/edit.json
-python -m motion render work/edit.json --draft -o work/draft.mp4
-Inspect actual moving footage and audio, revise and recheck. If resources are tight, time a short excerpt before committing to the requested length. Do not silently shorten it.
-python -m motion render work/edit.json --crf 17 -o work/final.mp4
-python -m motion qc work/final.mp4 -o work/qc.json
-python -m motion export-srt work/edit.json -o work/captions.srt
-python -m motion bundle work/edit.json -o work/editable
-Check video and audio streams, sync, duration, resolution, black frames, freezes, clipping, cuts and type. Fix issues and repeat checks. Return the private MP4, editable folder ZIP with referenced assets, recipe, analysis, nonempty SRT if applicable and QC report. Report any untested or missing result, including unavailable cloud time.
+Tool links: https://ffmpeg.org/ | https://github.com/PeterL1n/RobustVideoMatting | https://github.com/google-ai-edge/mediapipe | https://github.com/microsoft/onnxruntime
+Normal rendering does not require Higgsfield. This activation prompt does not grant a new account a shell, free compute, or access to my files. Ask me if any needed capability is absent; do not buy services.

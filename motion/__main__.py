@@ -18,6 +18,7 @@ def main():
     sub.add_parser("doctor")
     sub.add_parser("styles")
     sub.add_parser("catalog")
+    sub.add_parser("typography-registry")
     p = sub.add_parser("edit")
     p.add_argument("--audio", required=True)
     p.add_argument("--media", action="append", default=[])
@@ -122,6 +123,8 @@ def main():
         out = Path(q.out)
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(director.export(project.read(q.project)[0]), encoding="utf8")
+    elif q.cmd == "typography-registry":
+        print(json.dumps(typekit.type04.REGISTRY, ensure_ascii=False, indent=2))
     elif q.cmd == "catalog":
         print(
             json.dumps(

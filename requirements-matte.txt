@@ -1,0 +1,4 @@
+# Separate Python 3.12 environment, incompatible with the renderer's NumPy 2.
+mediapipe==0.10.21
+opencv-contrib-python==4.11.0.86
+numpy==1.26.4

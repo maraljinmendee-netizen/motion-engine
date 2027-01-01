@@ -1,0 +1,51 @@
+{
+  "width": 640,
+  "height": 360,
+  "fps": 24,
+  "duration": 6,
+  "clips": [
+    {
+      "kind": "video",
+      "source": "source/neon.mp4",
+      "start": 0,
+      "end": 6,
+      "layer": 0
+    },
+    {
+      "kind": "text",
+      "typography": "after-hours",
+      "text": "ӨӨРИЙН ЗАМ",
+      "start": 0,
+      "end": 3,
+      "layer": 20,
+      "word_times": [
+        0.0,
+        0.35
+      ],
+      "seed": 21,
+      "anchor": [
+        0.65,
+        0.83
+      ],
+      "plate_width": 0.65
+    },
+    {
+      "kind": "text",
+      "typography": "after-hours",
+      "text": "ҮҮЛСИЙН ЦААНА",
+      "start": 3,
+      "end": 6,
+      "layer": 20,
+      "word_times": [
+        0.0,
+        0.35
+      ],
+      "seed": 21,
+      "anchor": [
+        0.65,
+        0.83
+      ],
+      "plate_width": 0.65
+    }
+  ]
+}

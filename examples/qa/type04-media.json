@@ -1,0 +1,602 @@
+[
+  {
+    "file": "site/typography/after-hours-en.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "8cced070c9ecad73e64bab6ebce7ffb4b5e24f2f7a26fdf26a7d2e1cd2994d2a",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/after-hours-mn.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "d33b075d44f5f3e61344adc470a8cca7315b240db52ba6937ade6914eed12062",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/architectural-slice-en.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "65ed87cdb1a8f61d86926973523f30f72d675c496d3ee6cda4a3583bab5b1062",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/architectural-slice-mn.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "c89f7da2546e460cbcdecbf523334316811f81b9c2168bb6d7c3a9b22422fb2d",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/brush-mark-en.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "c638a3a12473c36e80a56a493c87ec97912ce2a8773ef76a16c8456f06afbc0d",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/brush-mark-mn.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "f3da85d65ccd64bfdd3c9523f5b981e1b90325a550a72bfa234765bb38c1b87e",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/chalk-note-en.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "24043ee0df4b12c8d3d8be5ccb8b88365755387d0d988430f3ed48148dc5682a",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/chalk-note-mn.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "f03267452feac8f21c21c632acc84a607eef3167d19edd04b9791d6b8ea45f04",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/cutout-passage-en.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "127ede5eae32baf409aaa3de22d8716c6a1ea31f795e8e98848cd5be553649ac",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/cutout-passage-mn.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "558e480a7151ed1c19ac3fab97e879450c56038a7e8935515b4f052505786c34",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/depth-counter-en.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "48fc1532faf7622d2cd98ebc5018a1778d1fb71dc44ffa1493600299e12cbc60",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/depth-counter-mn.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "e1879266cbc27122e4aa1ca3902019781ee5db94f70b7388819f438919d82b57",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/diagonal-pressure-en.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "2e4e83b3b98240207a8ce9c2085edd35f31178dafdbfc2c3f858caa9f45de238",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/diagonal-pressure-mn.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "d1c15da0e2fec84b0a672d10862ed59e0d1f6897a45f2c64fec33fad41d104d2",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/film-breath-en.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "0eefa411168c5b425dd3d0e250b4bd5ddf1c0c024acd53f07d2b6105316a55c6",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/film-breath-mn.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "e1a8f8d010e2b15742f50407b5b04fba6d4ca21022a689ce9cbd7158b116f322",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/floor-inscription-demo.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 960,
+    "height": 540,
+    "audio": true,
+    "sha256": "a3f241ab48acbe6c96989ffb5857d9e89e5f612880c55aad59c52c5b31fcf4ba",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/floor-inscription-en.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "535579c1c9ea7d4bf2c94e9ae17b0b45903395f2e6569b52b24427678cb895d7",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/floor-inscription-mn.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "212a57fd834b9977654d062d07be5e39e7226dcb876945db0bf40b6afba21d52",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/fracture-index-en.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "fe2a8cd704596247464ebeb281b5461643a7af657b66e8acbec9108e45c706fb",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/fracture-index-mn.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "204cf96c27a0724ae962d0cd763720d5c1bfe732fad2a4913cc2788721478928",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/glyph-assembly-en.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "958bf77c3d0951ccfd71b894046cb804eea5d442d79cd47a362efd1b4b686773",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/glyph-assembly-mn.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "a7f6e180b59ac07c38472fb6e78eefd9eb2dd88ef333ae64fb526a95459472db",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/gold-leaf-en.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "a890e03a87d26d40ca241a6eee441b43c9272223d1dce2313214c84d5326a538",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/gold-leaf-mn.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "07091bd74ae6301c30467c79dd57cf752a0831959faf3ed564661c4816c4a0b3",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/headline-column-en.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "b316271d7152fb6c8270197e36166deaed15bac1bd3e9e9cb5830bf3dd993bc9",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/headline-column-mn.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "360e3d4a69b0d3cb674a8d6c19473554f5abd8b42453f26f648dd21311b97d7a",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/matte-green.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 1200,
+    "height": 268,
+    "audio": false,
+    "sha256": "e8d0483c97d8410cd285413afdb769bf7af4fe2e1fd8816b1d72a094805fd484",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/matte-neon.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 1200,
+    "height": 268,
+    "audio": false,
+    "sha256": "c983330cbc404cc798ba61ed401dca38aca5f1b79a04d2fdde9a6894a07f3107",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/matte-room.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 1200,
+    "height": 268,
+    "audio": false,
+    "sha256": "2a084f3e320ffc54542b96348a4d9920b3c4bd5bc34a18ce269103e5e2dce310",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/matte-shadow.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 1200,
+    "height": 268,
+    "audio": false,
+    "sha256": "891fbc87aa502fa56d203ba00ad1b18b33b590e42f71534b17c4b8e51164a28a",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/matte-stairs.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 1200,
+    "height": 268,
+    "audio": false,
+    "sha256": "dfd3a333b3feb4c10053280a395315d02096f0e21f136fa046cfa0d8effbc050",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/mercury-demo.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 960,
+    "height": 540,
+    "audio": true,
+    "sha256": "af8a7f56daf7a38de384def1a58f5bb2f58d4f58dc48c3b38e7e3ef2e731ad3f",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/mercury-en.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "a705489f899da40c6f4279a267366ac8e5c6fe1bb8b33b0b2cca4fa620cc876c",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/mercury-mn.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "bea5665d8f0ae2db49e43819f984fbbe57b3f020c30c7873c0b680e8ad21544c",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/negative-space-en.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "e93fdc1ef0a215ea827769f1728da2dacc12ce31a7b35126cd91133d7dd46a4d",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/negative-space-mn.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "8c7a4ab5cce529dd3dfab8f899c42bb559a122b9c2c6825e5e598dbbff45283d",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/off-register-en.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "278658ebf0c3efa881407e2583b06145984ead31b0b5c2cc560eaf24ae8a07c5",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/off-register-mn.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "da0e3bec3478c8ff391234896412a4ff647ddc3dbd2411edfba40d2f647953e7",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/perspective-banner-en.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "d003abb95de7b9258f48ff91cc499dbf7f498332aeddac26f313e188b47579bf",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/perspective-banner-mn.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "3dba4a284d239a3fa8e44d2c8151b655f324d511d7af4f5881935284629ec131",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/portrait-reveal-en.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "e838ab58696e8230a77bc6e4c612422ced61a41db4a35755c99a5767fb803b98",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/portrait-reveal-mn.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "59ccceae4ceec76e8b8ba28cc56b025896cddc9eecc88e675d7db0a869188453",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/redaction-en.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "a13e88072fa3d07992d8866b7bc2e895899f994b81fe69a5d88bd437b9520899",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/redaction-mn.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "d4bfc964e2f8cbe2c7f0a7efbe32c5f0315b5602d8a54728c8b274fe91b770f4",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/signal-drop-demo.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 960,
+    "height": 540,
+    "audio": true,
+    "sha256": "b9ab982fe85d5890d970bddd65c4d9132a641deea10501c38b68203152890c3d",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/signal-drop-en.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "f59304ec2745e6e17c065e2779d23e2fee9fd27655a31896f21716891ab05dea",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/signal-drop-mn.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "182474897079a8bef955cb1f546ebbdade60cf2f22363c4da79cc18b064e1f14",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/silk-entry-demo.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 960,
+    "height": 540,
+    "audio": true,
+    "sha256": "730797363311090c3df291c19e3895f805501ce74e3431cde6ed29b052dec1fd",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/silk-entry-en.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "cf2df75459a659307d60813b0507f78292dd75a310b8e515058e425cb48bd47a",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/silk-entry-mn.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "305ba20b93a2a38f1ae48064de990f59a006d21a9869bb481bcd740412040d44",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/split-poster-en.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "031dc2b92b5788d213b3e2c72f70e78aaa0d5a90b007bb8ab37ee24bc3ddc40e",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/split-poster-mn.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "8542db4b043eafcb43b8d7042194eb0b3502044e224790909121adc6f52a8482",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/spring-rail-en.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "d340909dbdbeec03df6f90c3cf0ecc54ef8c22e8f5328a3bb0f09217148497cf",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/spring-rail-mn.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "4ee1df27a95047e3096f80bb19f06a869c22032ed1b1c73adb2cbca389d2a57a",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/street-stamp-en.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "112b80eb4c9b5e27735aa224e35f7847cad0d89464d3d93ee6e463e42fdd9ce2",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/street-stamp-mn.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "e01f9916550bc1317fed4e045b011021e03c5978d22315cbdb7dc9ebf237a858",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/wall-monument-demo.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 960,
+    "height": 540,
+    "audio": true,
+    "sha256": "43c9bf67c2a55a8c7994241f03198fc22454f76d51e90fa630a56f8706b49225",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/wall-monument-en.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "97c0e2281fa9f7b3ae2e0ac7efab433d6e954f0a9f7c7eeb0e4c8cf57be736e2",
+    "decode": "pass"
+  },
+  {
+    "file": "site/typography/wall-monument-mn.mp4",
+    "frames": 144,
+    "duration": 6.0,
+    "width": 640,
+    "height": 360,
+    "audio": false,
+    "sha256": "aea335a2e074c1cde818063c00bd6bdb42666c68e9dafd55c37c43af79d49389",
+    "decode": "pass"
+  }
+]
