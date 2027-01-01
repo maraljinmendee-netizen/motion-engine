@@ -1,0 +1,16 @@
+{
+  "width": 960,
+  "height": 540,
+  "fps": "24/1",
+  "frames": 144,
+  "duration": 6.0,
+  "video_codec": "h264",
+  "audio_codec": null,
+  "bytes": 1500887,
+  "decoded": true,
+  "sampled": 12,
+  "min_luma": 84.17,
+  "black_samples": 0,
+  "avg_frame_change": 15.852,
+  "static_samples": 0
+}

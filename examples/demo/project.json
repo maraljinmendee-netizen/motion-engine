@@ -1,0 +1,140 @@
+{
+  "width": 960,
+  "height": 540,
+  "fps": 24,
+  "duration": 18,
+  "audio": "original-score.wav",
+  "clips": [
+    {
+      "start": 0,
+      "end": 3.483,
+      "style": "concrete-dreams",
+      "seed": 42,
+      "layer": 0,
+      "camera": [
+        {
+          "time": 0,
+          "zoom": 1.045,
+          "pan_x": 0
+        },
+        {
+          "time": 3.483,
+          "zoom": 1.17,
+          "pan_x": 0.02
+        }
+      ],
+      "effects": []
+    },
+    {
+      "start": 3.483,
+      "end": 5.9791,
+      "style": "paper-universe",
+      "seed": 43,
+      "layer": 0,
+      "camera": [
+        {
+          "time": 0,
+          "zoom": 1.15,
+          "pan_x": 0
+        },
+        {
+          "time": 2.4960999999999998,
+          "zoom": 1.02,
+          "pan_x": -0.02
+        }
+      ],
+      "effects": []
+    },
+    {
+      "start": 5.9791,
+      "end": 8.9745,
+      "style": "broken-signal",
+      "seed": 44,
+      "layer": 0,
+      "camera": [
+        {
+          "time": 0,
+          "zoom": 1.045,
+          "pan_x": 0
+        },
+        {
+          "time": 2.995400000000001,
+          "zoom": 1.17,
+          "pan_x": 0.02
+        }
+      ],
+      "effects": [
+        {
+          "type": "glitch",
+          "amount": 0.2
+        }
+      ]
+    },
+    {
+      "start": 8.9745,
+      "end": 11.9699,
+      "style": "thermal-ghost",
+      "seed": 45,
+      "layer": 0,
+      "camera": [
+        {
+          "time": 0,
+          "zoom": 1.15,
+          "pan_x": 0
+        },
+        {
+          "time": 2.9954,
+          "zoom": 1.02,
+          "pan_x": -0.02
+        }
+      ],
+      "effects": []
+    },
+    {
+      "start": 11.9699,
+      "end": 14.9653,
+      "style": "liquid-chrome",
+      "seed": 46,
+      "layer": 0,
+      "camera": [
+        {
+          "time": 0,
+          "zoom": 1.045,
+          "pan_x": 0
+        },
+        {
+          "time": 2.9953999999999983,
+          "zoom": 1.17,
+          "pan_x": 0.02
+        }
+      ],
+      "effects": []
+    },
+    {
+      "start": 14.9653,
+      "end": 18,
+      "style": "gravity-field",
+      "seed": 47,
+      "layer": 0,
+      "camera": [
+        {
+          "time": 0,
+          "zoom": 1.15,
+          "pan_x": 0
+        },
+        {
+          "time": 3.034700000000001,
+          "zoom": 1.02,
+          "pan_x": -0.02
+        }
+      ],
+      "effects": [
+        {
+          "type": "bloom",
+          "amount": 0.18
+        }
+      ],
+      "fade_out": 0.38
+    }
+  ]
+}

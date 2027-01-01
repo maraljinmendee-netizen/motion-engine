@@ -1,0 +1,51 @@
+{
+  "width": 960,
+  "height": 540,
+  "fps": 24,
+  "duration": 6,
+  "clips": [
+    {
+      "start": 0,
+      "end": 3.5,
+      "style": "paper-universe",
+      "seed": 46,
+      "camera": [
+        {
+          "time": 0,
+          "zoom": 1.015,
+          "pan_x": 0
+        },
+        {
+          "time": 3.5,
+          "zoom": 1.1,
+          "pan_x": 0.012
+        }
+      ],
+      "effects": []
+    },
+    {
+      "start": 3.5,
+      "end": 6,
+      "style": "paper-universe",
+      "seed": 46,
+      "camera": [
+        {
+          "time": 0,
+          "zoom": 1.22,
+          "pan_x": -0.025
+        },
+        {
+          "time": 2.5,
+          "zoom": 1.055,
+          "pan_x": 0.01
+        }
+      ],
+      "effects": [
+        {
+          "type": "vignette",
+          "amount": 0.18
+        }
+      ]
+    }
+  ]
+}

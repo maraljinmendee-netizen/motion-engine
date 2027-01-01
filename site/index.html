@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOTION / Visual Studio</title>
+<meta name="description" content="Original motion studies and portable AI production prompts.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header"><a class="wordmark" href="#top"><span class="mark"><i></i><i></i><i></i><i></i></span> MOTION<span class="slash">/</span></a><nav><a href="#visuals">Visual library</a><a href="#builder">Build prompt</a><a href="#toolchain">Engine &amp; tools</a></nav><a href="https://github.com/maraljinmendee-netizen/motion-engine" class="version">GITHUB</a></header>
+<main id="top">
+<section class="hero">
+<div class="hero-copy"><p class="eyebrow">ORIGINAL MOTION STUDIES</p><h1>Give your AI<br>a visual direction.</h1><p class="lede">Six rendered worlds. One portable production engine. Choose a visual language, build a complete prompt, and take it to the AI you want to work with.</p><a class="primary" href="#visuals">Explore the library</a></div>
+<div class="hero-visual"><video id="hero-video" poster="previews/liquid-chrome.jpg" autoplay loop muted playsinline preload="metadata" src="previews/liquid-chrome.mp4"></video><div class="hero-label"><span>LIQUID CHROME</span><span>960 × 540 · 24 FPS</span></div></div>
+</section>
+<section class="section" id="visuals"><div class="section-title"><div><p class="eyebrow">THE LIBRARY</p><h2>Find your visual language.</h2></div><p class="dim">Rendered with MOTION Engine. Select a study to set the production direction.</p></div>
+<div class="layout">
+<div class="gallery" id="gallery"></div>
+<aside class="builder" id="builder">
+<p class="eyebrow">PRODUCTION PROMPT</p><h2>Build the brief.</h2>
+<div class="selection"><img id="selected-image" src="previews/liquid-chrome.jpg" alt=""><div><span class="dim small">SELECTED STUDY</span><h3 id="selected-name">Liquid Chrome</h3><p id="selected-category" class="dim small">Sculptural / reflective</p></div></div>
+<label for="repo">Engine repository <span class="optional"></span></label><input id="repo" type="url" value="https://github.com/maraljinmendee-netizen/motion-engine" spellcheck="false"><p class="field-note" id="repo-status">Attach a source ZIP if Git access is unavailable.</p>
+<div class="fields"><div><label for="format">Canvas</label><select id="format"><option value="16:9">Landscape · 16:9</option><option value="9:16">Portrait · 9:16</option><option value="1:1">Square · 1:1</option></select></div><div><label for="length">Duration</label><select id="length"><option value="15">15 seconds</option><option value="30" selected>30 seconds</option><option value="60">60 seconds</option><option value="full">Full song</option></select></div></div>
+<label for="concept">Your concept <span class="optional">(optional)</span></label><textarea id="concept" rows="3" placeholder="A feeling, narrative, shot, or theme you want to explore."></textarea>
+<div class="prompt-heading"><label for="prompt">READY-TO-PASTE PROMPT</label><span class="dim small" id="word-count"></span></div>
+<textarea id="prompt" readonly rows="8" spellcheck="false" aria-label="Generated production prompt"></textarea>
+<div class="actions"><button class="primary" id="copy">Copy production prompt</button><button class="secondary" id="download">Save .txt</button></div>
+<p class="status" id="status" aria-live="polite"></p><p class="field-note">Paste into a tool-capable AI and attach your authorized audio. No account-specific memory required.</p>
+</aside></div></section>
+<section class="section reel-section" id="reel"><div class="section-title"><div><p class="eyebrow">PRODUCTION TEST</p><h2>Six worlds, one rhythm.</h2></div><p class="dim">An 18-second beat-synchronized engine demonstration, scored with an original instrumental test track.</p></div><video class="reel" controls playsinline preload="metadata" poster="previews/gravity-field.jpg" src="previews/demo-reel.mp4" aria-label="18-second demonstration reel with original soundtrack"></video></section>
+<section class="section" id="toolchain"><div class="section-title"><div><p class="eyebrow">THE WORKFLOW</p><h2>Built for your AI, not a subscription.</h2></div><p class="dim">The engine is a CLI controlled by structured JSON. The site does not render video or send your song anywhere.</p></div>
+<div class="steps"><div><h3>Analyze</h3><p>Decode audio and estimate tempo, onsets, energy and frequency bands.</p></div><div><h3>Direct</h3><p>Write an editable timeline with scenes, camera keyframes, layers and effects.</p></div><div><h3>Render</h3><p>Generate frames and composite media using the CPU-first runtime and FFmpeg.</p></div><div><h3>Review</h3><p>Check the encoded result, fix visible defects, and deliver MP4 and source.</p></div></div>
+<div class="tools"><a href="https://github.com/FFmpeg/FFmpeg" target="_blank" rel="noopener">FFmpeg <span>Encoding</span></a><a href="https://github.com/numpy/numpy" target="_blank" rel="noopener">NumPy <span>CPU shaders</span></a><a href="https://github.com/python-pillow/Pillow" target="_blank" rel="noopener">Pillow <span>Rendering</span></a><a href="https://github.com/blender/blender" target="_blank" rel="noopener">Blender <span>Optional 3D</span></a><a href="https://github.com/librosa/librosa" target="_blank" rel="noopener">librosa <span>Optional analysis</span></a><a href="https://github.com/openai/whisper" target="_blank" rel="noopener">Whisper <span>Optional transcription</span></a></div>
+</section></main><footer><a class="wordmark" href="#top">MOTION<span class="slash">/</span></a><p>Original studies · Silent visual previews · AI-controlled production toolkit</p><a href="#top">Back to top</a></footer>
+<script src="styles.js"></script><script src="app.js"></script>
+</body></html>

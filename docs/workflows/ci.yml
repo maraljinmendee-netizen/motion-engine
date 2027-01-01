@@ -1,0 +1,22 @@
+name: Engine tests
+on:
+  workflow_dispatch:
+  push:
+    paths: ["motion/**", "tests/**", "requirements.txt", ".github/workflows/ci.yml"]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    if: github.event.repository.visibility == 'public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - run: pip install -r requirements.txt
+      - run: python -m motion doctor
+      - run: python -m unittest discover -s tests -v

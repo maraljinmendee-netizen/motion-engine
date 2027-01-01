@@ -1,0 +1,12 @@
+test_all_styles_seed_repeat_motion (test_engine.EngineTests.test_all_styles_seed_repeat_motion) ... ok
+test_camera (test_engine.EngineTests.test_camera) ... ok
+test_click_tempo (test_engine.EngineTests.test_click_tempo) ... ok
+test_end_to_end_composite_import_audio (test_engine.EngineTests.test_end_to_end_composite_import_audio) ... ok
+test_plan_and_validation (test_engine.EngineTests.test_plan_and_validation) ... ok
+test_portrait_presets (test_engine.EngineTests.test_portrait_presets) ... ok
+test_silent_audio (test_engine.EngineTests.test_silent_audio) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 4.617s
+
+OK
