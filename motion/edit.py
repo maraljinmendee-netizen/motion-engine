@@ -64,9 +64,14 @@ def bundle(source, dest):
     dest = Path(dest)
     (dest / "media").mkdir(parents=True, exist_ok=False)
     refs = [(p, "audio")] if "audio" in p else []
-    refs.extend(
-        (c, "source") for c in p["clips"] + p.get("audio_tracks", []) if "source" in c
-    )
+
+    def visit(clips):
+        for c in clips:
+            if "source" in c:
+                refs.append((c, "source"))
+            visit(c.get("children", []))
+
+    visit(p["clips"] + p.get("audio_tracks", []))
     for c, k in refs:
         src = root / c[k]
         with src.open("rb") as fd:

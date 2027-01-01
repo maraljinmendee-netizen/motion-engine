@@ -1,0 +1,5 @@
+const fs=require('fs'),make=require('../../site/brief.js')
+const data=JSON.parse(fs.readFileSync('site/catalog.js','utf8').trim().slice('const catalog = '.length,-1))
+fs.writeFileSync('START_HERE.txt',make(data)+'\n')
+fs.mkdirSync('prompts/edit',{recursive:true})
+for(const r of data.filter(r=>r.category==='Templates'))fs.writeFileSync('prompts/edit/'+r.id+'.txt',make(data,[r.id],{template:r.id})+'\n')

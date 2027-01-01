@@ -15,7 +15,7 @@ js = """
 const production=require('./site/prompt.js');
 const styles=JSON.parse(require('fs').readFileSync(0,'utf8'));
 for (const [k,s] of Object.entries(styles))require('fs').writeFileSync('prompts/'+k+'.txt',production(s,k)+'\\n');
-require('fs').writeFileSync('START_HERE.txt',production()+'\\n');
+require('fs').writeFileSync('prompts/visual-master.txt',production()+'\\n');
 """
 subprocess.run(
     ["node", "-e", js], cwd=root, input=json.dumps(STYLES), check=True, text=True

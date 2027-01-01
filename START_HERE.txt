@@ -1,42 +1,68 @@
-MOTION ENGINE 0.2 / MUSIC VIDEO PRODUCTION
-Act as my director, technical artist, editor and QA operator. Execute the production in a free cloud workspace. Return the actual video and editable files. This brief stands alone. No prior chat, account or API key is required by the engine.
+MOTION EDIT / Execute this private music video project in a cloud workspace.
+I want a real edited MP4 and an editable package. No paid services or local laptop rendering. Never publish my inputs or outputs. No prior conversation, account memory or GitHub write access is needed.
+Use the attached authorized song. Ask for the file if missing. Use any authorized footage and lyrics I supply. Do not download music or invent lyrics. If you cannot execute Python, FFmpeg or get the public code, explain the exact blocker and give me the free notebook link below. Do not claim unrun commands succeeded.
 
 SOURCE
 https://github.com/maraljinmendee-netizen/motion-engine
-Gallery https://maraljinmendee-netizen.github.io/motion-engine/site/
-Download https://github.com/maraljinmendee-netizen/motion-engine/archive/refs/heads/main.zip
-Documentation https://github.com/maraljinmendee-netizen/motion-engine/blob/main/docs/ENGINE.md
-Use a clean checkout of main, or my portable ZIP. Record the commit or backup version. Read README.md, AGENTS.md, docs/ENGINE.md and docs/RESEARCH.md. Inspect the source before executing. If checkout fails, try the archive or attached source. Ask for the ZIP only if necessary.
+https://github.com/maraljinmendee-netizen/motion-engine/archive/refs/heads/main.zip
+https://maraljinmendee-netizen.github.io/motion-engine/site/
+https://colab.research.google.com/github/maraljinmendee-netizen/motion-engine/blob/main/MOTION.ipynb
+Get the public main branch via git clone --depth 1 https://github.com/maraljinmendee-netizen/motion-engine.git or extract the ZIP or my attached backup. Record the revision. Work inside the extracted repository. Read AGENTS.md and docs/EDIT.md, including font and audio limitations. Check SHA256SUMS.txt before edits. Use a clean cloud Linux environment, Python 3.12 and https://ffmpeg.org with ffprobe, libx264 and AAC. Install requirements.txt in a fresh venv (NumPy, Pillow, opencv-python-headless, fonttools). Never disable TLS verification. Keep my inputs and outputs in a private work folder. Use a separate copy for every revision.
 
-INPUT AND RIGHTS
-Use my attached authorized song as the master. Work on a private copy. Never retrieve protected music, synthesize a replacement, publish my inputs or upload them to third-party APIs. If the song is missing, request it. The bundled examples/demo/original-score.wav is only for a self-test. Use authorized images and footage. Preserve the track's pitch, timing and arrangement. Use my timed SRT when supplied. Never guess lyrics.
-Zero spending. No heavy processing on my laptop. Use a cloud shell with Python 3.12, NumPy 2.3.5, Pillow 13.0.0, FFmpeg and ffprobe with H.264/libx264 and AAC. No GPU required. Check disk and free runtime limits first. If blocked, name the exact action I must take and continue safe independent work.
-Tools https://github.com/FFmpeg/FFmpeg | https://github.com/numpy/numpy | https://github.com/python-pillow/Pillow
-Optional trusted 3D scenes https://github.com/blender/blender
+DIRECTION
+УБ / After dark — Torn frames on the pickup, Cyrillic punches on the kick. Return to a clean face between hits.
+Hip-hop / Nocturnal. My footage if supplied. Use Mongolian Cyrillic and English, preserving supplied code-switching.
+Create an opening motif and develop it through a breakdown, a peak and a decisive ending.
+Reference clip https://maraljinmendee-netizen.github.io/motion-engine/site/edit/ub-rap.mp4
 
-BRIEF
-Review the twelve visual studies with python -m motion styles and site/previews/. Select one lead style that serves the song. Default to night-platform if no other choice is stronger. In the commands below substitute your chosen style ID. Use examples/previews/<style-id>.json as a visual reference.
-Genre auto. Mood neutral. Format 16:9, 1280x720, 24 fps, 720p. Duration full attached song.
-Creative note (art direction only) — Find a visual motif in the music. Establish it, transform it at the strongest phrase and resolve it in a distinct ending.
+Use the template as a starting point. Honor all selected styles where the material allows. With no footage, discuss an original shot plan and use authorized original assets where available. The bundled demo plates are a disclosed fallback for a proof. Never present them as newly filmed performance footage. Time remaps need moving clips.
 
-EXECUTION
-From the repository root use a fresh environment. On Linux run these commands after verifying dependencies. Replace the example SONG path with the actual input. Omit --seconds if the song is shorter. Keep outputs in a fresh work directory.
-python -m venv .venv
-. .venv/bin/activate
-python -m pip install -r requirements.txt
-python -m motion doctor
-python -m unittest discover -s tests -v
-SONG="/absolute/path/to/attached-song.wav"
-python -m motion analyze "$SONG" -o work/analysis.json
-python -m motion plan --audio "$SONG" --style night-platform --genre auto --mood neutral --width 1280 --height 720 --fps 24 --seed 42 -o work/project.json
+Save this exact JSON as work/recipe.json
+{
+  "template": "ub-rap",
+  "genre": "Hip-hop",
+  "mood": "Nocturnal",
+  "language": "both",
+  "intensity": 0.8,
+  "accent": "#e9ff32",
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "duration": 0,
+  "seed": 57,
+  "effects": [
+    "tear",
+    "rgb-split",
+    "blocks"
+  ],
+  "motion": [
+    "shock",
+    "stutter"
+  ],
+  "typography": [
+    "glitch-type",
+    "impact",
+    "marker"
+  ],
+  "transitions": [
+    "glitch-cut",
+    "shred"
+  ],
+  "grades": [
+    "steel"
+  ]
+}
 
-Inspect the waveform, BPM confidence, onsets, band energy and suggested sections. Verify against the recording. Use manual cue points if tempo is ambiguous. Write work/storyboard.md with time ranges, dramatic purpose, framing, action and transition for each shot. Edit work/project.json accordingly. Treat plan as a rough cut. Make the subject evolve. Vary camera scale, depth, shot length and action across phrases. Track a focal point with keyframes, motivate transitions and protect text margins. For graphic typography use only approved words. Avoid repeated loops, random flashing and mechanical cuts on every beat.
-Render a short representative excerpt first by trimming a copy of the timeline, including camera times and audio offset. Check actual frames, movement and synchronization. Fix and repeat. Then run:
-python -m motion validate work/project.json
-python -m motion render work/project.json --draft -o work/review.mp4
-python -m motion render work/project.json --crf 17 -o work/final.mp4
+EXECUTE
+Run python -m motion doctor and python -m motion catalog. Replace SONG and FILE below with quoted real file paths. Pass --media FILE once per clip or image in story order. Omit it entirely for the bundled proof. Add --srt FILE for timed lyrics or --lyrics FILE for plain text. Omit both without lyrics. Language is a direction for you, not automatic translation. Zero duration means full song.
+python -m motion analyze SONG -o work/analysis.json
+python -m motion edit --audio SONG --recipe work/recipe.json --media FILE -o work/edit.json
+Inspect tempo, bass, onsets and sections against the audio. Review shot choices, source_start, time_map, cut frames, overlaps, masks and local effect curves. Revise the JSON to match the actual hook, line meanings and mood. Place decisive hits deliberately and leave space between bursts. Avoid rapid flashes. Keep faces clear. Check Ө ө Ү ү Ё ё, line breaks, readable holds and safe margins. Verify word_times manually against the recording. Plain lyric timestamps are estimates. Flag uncertainty. Never claim singing recognition was validated.
+python -m motion validate work/edit.json
+python -m motion render work/edit.json --draft -o work/draft.mp4
+Inspect actual moving footage and audio, revise and recheck. If resources are tight, time a short excerpt before committing to the requested length. Do not silently shorten it.
+python -m motion render work/edit.json --crf 17 -o work/final.mp4
 python -m motion qc work/final.mp4 -o work/qc.json
-python -m motion bundle work/project.json -o work/private-project
-
-DELIVERY
-Review the exported film, especially opening, transitions and ending. Confirm playback, duration, correct aspect, audio level, sync, no unplanned black/static frames, unintended edge exposure, cropping or clipped text. Report any unresolved defects and untested items. Deliver the MP4, private project bundle, analysis, storyboard, QC and any custom source with rerun instructions. Keep private files out of GitHub. Never claim a render, upload or verification you did not perform.
+python -m motion export-srt work/edit.json -o work/captions.srt
+python -m motion bundle work/edit.json -o work/editable
+Check video and audio streams, sync, duration, resolution, black frames, freezes, clipping, cuts and type. Fix issues and repeat checks. Return the private MP4, editable folder ZIP with referenced assets, recipe, analysis, nonempty SRT if applicable and QC report. Report any untested or missing result, including unavailable cloud time.

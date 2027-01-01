@@ -46,7 +46,7 @@ const fs=require('fs'),make=require('./site/prompt.js'),assert=require('node:ass
 const expected=JSON.parse(fs.readFileSync(0,'utf8'));
 const styles=JSON.parse(fs.readFileSync('site/styles.js','utf8').trim().slice('const STYLES = '.length,-1));
 assert.deepEqual(styles,expected);
-assert.equal(fs.readFileSync('START_HERE.txt','utf8').trim(),make());
+assert.equal(fs.readFileSync('prompts/visual-master.txt','utf8').trim(),make());
 for(const [k,s] of Object.entries(styles)){
   assert.equal(fs.readFileSync('prompts/'+k+'.txt','utf8').trim(),make(s,k));
   for(const ratio of ['16:9','9:16','1:1'])for(const quality of ['draft','720p','1080p']){

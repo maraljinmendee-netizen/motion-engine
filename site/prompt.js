@@ -11,7 +11,7 @@ function production(style, key, options={}) {
 Direction — ${style.direction}
 Open examples/previews/${key}.json and site/previews/${key}.mp4. Reuse its renderer and adapt the framing, phase, speed, lighting, hue and effects to my track.`:
   'Review the twelve visual studies with python -m motion styles and site/previews/. Select one lead style that serves the song. Default to night-platform if no other choice is stronger. In the commands below substitute your chosen style ID. Use examples/previews/<style-id>.json as a visual reference.';
-  return `MOTION ENGINE 0.2 / MUSIC VIDEO PRODUCTION
+  return `MOTION ENGINE 0.3 / OPTIONAL VISUAL PRODUCTION
 Act as my director, technical artist, editor and QA operator. Execute the production in a free cloud workspace. Return the actual video and editable files. This brief stands alone. No prior chat, account or API key is required by the engine.
 
 SOURCE
@@ -23,7 +23,7 @@ Use a clean checkout of main, or my portable ZIP. Record the commit or backup ve
 
 INPUT AND RIGHTS
 Use my attached authorized song as the master. Work on a private copy. Never retrieve protected music, synthesize a replacement, publish my inputs or upload them to third-party APIs. If the song is missing, request it. The bundled examples/demo/original-score.wav is only for a self-test. Use authorized images and footage. Preserve the track's pitch, timing and arrangement. Use my timed SRT when supplied. Never guess lyrics.
-Zero spending. No heavy processing on my laptop. Use a cloud shell with Python 3.12, NumPy 2.3.5, Pillow 13.0.0, FFmpeg and ffprobe with H.264/libx264 and AAC. No GPU required. Check disk and free runtime limits first. If blocked, name the exact action I must take and continue safe independent work.
+Zero spending. No heavy processing on my laptop. Use a cloud shell with Python 3.12, NumPy 2.3.5, Pillow 13.0.0, opencv-python-headless 4.13.0.92, fonttools 4.61.1, FFmpeg and ffprobe with H.264/libx264 and AAC. No GPU required. Check disk and free runtime limits first. If blocked, name the exact action I must take and continue safe independent work.
 Tools https://github.com/FFmpeg/FFmpeg | https://github.com/numpy/numpy | https://github.com/python-pillow/Pillow
 Optional trusted 3D scenes https://github.com/blender/blender
 

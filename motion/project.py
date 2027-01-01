@@ -3,6 +3,7 @@
 from pathlib import Path
 import json, math
 from .presets import STYLES
+from . import composite
 
 
 def finite(v, label, lo=None, hi=None):
@@ -67,7 +68,19 @@ def validate(p, root=None):
                 raise ValueError("Text clip needs text")
             if c.get("position", "bottom") not in ("top", "center", "bottom"):
                 raise ValueError("Unknown text position")
-        elif kind not in ("visual", "video", "image", "text"):
+        elif kind == "group":
+            validate(
+                dict(
+                    width=p["width"],
+                    height=p["height"],
+                    fps=p["fps"],
+                    duration=b - a,
+                    clips=c.get("children"),
+                    stacks=p.get("stacks", {}),
+                ),
+                root,
+            )
+        elif kind not in ("visual", "video", "image", "text", "adjustment"):
             raise ValueError(f"Unknown clip kind: {kind}")
         finite(c.get("layer", 0), "layer", -100, 100)
         finite(c.get("opacity", 1), "opacity", 0, 1)
@@ -121,19 +134,7 @@ def validate(p, root=None):
             ]:
                 if name in key:
                     finite(key[name], name, lo, hi)
-        for e in c.get("effects", []):
-            if e.get("type") not in (
-                "grade",
-                "grain",
-                "vignette",
-                "bloom",
-                "chromatic",
-                "glitch",
-                "scanlines",
-                "wave",
-            ):
-                raise ValueError(f"Unknown effect {e.get('type')}")
-            finite(e.get("amount", 0.3), "effect.amount", 0, 1)
+        composite.check(c, p, finite)
     return p
 
 

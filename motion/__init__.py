@@ -1,3 +1,3 @@
-"""MOTION: portable CPU-first visual production runtime."""
+"""MOTION EDIT • portable editing engine."""
 
-__version__ = "0.2.0"
+__version__ = "0.3.0"

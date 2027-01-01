@@ -1,66 +1,50 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#101010">
-<title>MOTION — Visual Library</title>
-<meta name="description" content="Watch original moving-image studies and take a production brief into your next cloud session.">
-<link rel="stylesheet" href="style.css?v=2">
-<script src="styles.js" defer></script><script src="prompt.js" defer></script><script src="app.js?v=2" defer></script>
-</head>
-<body>
-<header><a class="brand" href="./" aria-label="Motion home"><svg viewBox="0 0 44 30" width="40" height="28" fill="currentColor" aria-hidden="true"><path d="M0 28 11 2h8L8 28zm12 0L23 2h8L20 28zm12 0L35 2h8L32 28z"/></svg>MOTION</a>
-<nav><a href="#library">Library</a><a href="#workflow">How to use</a><a href="https://github.com/maraljinmendee-netizen/motion-engine">GitHub</a></nav></header>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MOTION EDIT — Music video library</title>
+<meta name="theme-color" content="#101110">
+<meta name="description" content="Build a music video brief from real edits, Mongolian and English type, color and movement.">
+<link rel="stylesheet" href="edit.css">
+<script defer src="catalog.js"></script><script defer src="brief.js"></script><script defer src="library.js"></script>
+</head><body>
+<header><a href="./" class="logo"><i></i>MOTION <em>EDIT</em></a>
+<nav><a href="#library">Library</a><a href="visuals.html">Visuals</a><a class="source" href="https://github.com/maraljinmendee-netizen/motion-engine">GitHub ↗</a></nav>
+<button class="lime" id="open">Build prompt <b id="count">0</b></button></header>
 <main>
-<section id="feature" aria-labelledby="film-title">
-<div><span class="micro">Featured film &nbsp; / &nbsp; 00:18</span>
-<h1 id="film-title">Departure</h1>
-<p>A traveler follows a single light from a rain-soaked platform to the open sea.</p>
-<button class="primary" id="watch"><span class="triangle"></span>Play film</button></div>
-</section>
-<section id="library">
-<div class="bar"><h2>Visual library <sup id="count"></sup></h2>
-<label class="search"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"></circle><path d="m15 15 6 6"/></svg><input type="search" id="search" placeholder="Search styles" aria-label="Search styles"></label></div>
-<div id="categories" aria-label="Style categories"></div>
-<div id="grid"></div>
-<p id="empty" hidden>No matching styles. <button id="clear">Clear filters</button></p>
-</section>
-<section id="workflow">
-<h2>Make a music video</h2>
-<div><p>Open a style, watch the loop and copy its production prompt. Paste it into a fresh ChatGPT or Codex session with cloud execution and attach your authorized song.</p>
-<p>The engine runs in that workspace. Your files stay off this site. If the session cannot reach GitHub, attach the source ZIP too.</p>
-<button class="primary" id="master">Copy master prompt</button>
-<details id="masterdetail"><summary>Read master prompt</summary><textarea id="mastertext" readonly aria-label="Master prompt"></textarea></details>
-</div>
-<div class="links">
-<a href="https://github.com/maraljinmendee-netizen/motion-engine/archive/refs/heads/main.zip">Download engine ZIP</a>
-<a href="https://github.com/maraljinmendee-netizen/motion-engine/blob/main/docs/ENGINE.md">Engine manual</a>
-<a href="https://github.com/maraljinmendee-netizen/motion-engine/blob/main/docs/RESEARCH.md">Tools &amp; licenses</a>
-<a href="previews/portrait.mp4">Portrait example</a>
-<a href="previews/demo-reel.mp4">Original six-style reel</a>
-</div>
-</section>
+<section class="hero"><div class="heroCopy"><small><span></span> FEATURED EDIT　 /　 УЛААНБААТАР</small>
+<h1>NIGHT<br><em>SHIFT</em></h1>
+<div class="actions"><button id="watch" class="lime">▶　Play film　 2:00</button><button id="reel">Showreel　 0:48</button></div></div>
+<div class="code">01 / ҮҮР ЦАЙТАЛ　　　　　　 MN + EN</div></section>
+<section id="library"><div class="line"><div><h2>Edit library <sup id="total"></sup></h2><p>Preview a cut. Pick a template or mix your own effects. Copy one prompt.</p></div>
+<input id="search" aria-label="Search library" type="search" placeholder="Search glitch, karaoke, VHS…"></div>
+<div id="filters"></div><div id="grid"></div>
+<div id="empty" hidden>No matches. <button id="reset">Clear filters</button></div></section>
 </main>
-<footer>MOTION ENGINE &nbsp; 0.2 <a href="#library">Back to library</a></footer>
-<dialog id="screen"><div class="top"><span class="micro" id="screenname">Departure</span><button class="expand" type="button">Fullscreen</button><button class="close" aria-label="Close film">×</button></div><video controls playsinline preload="none" poster="previews/departure.jpg" src="previews/departure.mp4"></video></dialog>
-<dialog id="studio" aria-labelledby="style">
-<div class="top"><span class="micro" id="category"></span><button class="expand" type="button">Fullscreen</button><button class="close" aria-label="Close style">×</button></div>
-<div class="spread">
-<div><video id="clip" controls muted loop playsinline preload="none"></video>
-<h2 id="style"></h2><p id="intro"></p><p id="direction"></p><p class="tools"><a id="preset">Preset JSON</a> &nbsp; / &nbsp; <a href="https://github.com/maraljinmendee-netizen/motion-engine/blob/main/docs/ENGINE.md">Engine manual</a></p></div>
-<div><h3>Production prompt</h3>
-<form>
-<label>Genre<select id="genre"><option value="auto">Auto</option><option>ambient</option><option>ballad</option><option>cinematic</option><option>dance</option><option>electronic</option><option>hip-hop</option><option>rock</option><option>pop</option></select></label>
-<label>Mood<select id="mood"><option>neutral</option><option>dreamy</option><option>dark</option><option>bright</option><option>intense</option></select></label>
-<label>Aspect ratio<select id="ratio"><option>16:9</option><option>9:16</option><option>1:1</option></select></label>
-<label>Duration<select id="duration"><option value="full">Full song</option><option value="6">6 seconds</option><option value="15">15 seconds</option><option value="30">30 seconds</option><option value="60">60 seconds</option></select></label>
-<label class="span">Render quality<select id="quality"><option value="720p">HD · 720p</option><option value="1080p">Full HD · 1080p</option><option value="draft">Draft · 360p</option></select></label>
-<label class="span">Creative note<textarea rows="2" id="concept" maxlength="1600" placeholder="A place, a story, a color…"></textarea></label>
+<footer><div><b>MOTION EDIT　/　0.3</b><p>Paste the prompt in a cloud coding session. Attach your track, footage and timed lyrics there. Your media stays off this site.</p></div>
+<a href="visuals.html">12 procedural visuals ↗</a><a href="https://github.com/maraljinmendee-netizen/motion-engine/blob/main/docs/EDIT.md">Editing guide ↗</a>
+<a href="https://colab.research.google.com/github/maraljinmendee-netizen/motion-engine/blob/main/MOTION.ipynb">Cloud notebook ↗</a></footer>
+<dialog id="preview"><div class="line"><small id="type"></small><button class="x" aria-label="Close preview">×</button></div>
+<video id="clip" controls playsinline preload="none"></video>
+<div class="line"><h2 id="title"></h2><button id="full">Full screen ⛶</button></div>
+<p id="desc"></p><p id="params"></p>
+<div class="actions"><button id="add" class="lime">Add to prompt</button><button id="configure">Configure prompt →</button><a id="download">Open MP4 ↗</a></div>
+<div class="resources"></div></dialog>
+<dialog id="builder"><div class="line"><h2>Build prompt</h2><button class="x" aria-label="Close builder">×</button></div>
+<p>One base template. Your picks replace its defaults in each selected category. Remove a pick to restore defaults.</p>
+<div id="tray"></div>
+<form id="options">
+<label>Template<select id="template"></select></label><label>Caption language<select id="language"><option value="both">Монгол + English</option><option value="mn">Монгол</option><option value="en">English</option><option value="none">No captions</option></select></label>
+<label>Genre<input id="genre" value="Hip-hop"></label><label>Mood<input id="mood" value="Nocturnal"></label>
+<label>Frame<select id="ratio"><option>16:9</option><option>9:16</option><option>1:1</option></select></label>
+<label>Resolution<select id="quality"><option>720p</option><option>1080p</option><option>360p</option></select></label>
+<label>Duration<select id="duration"><option value="0">Full song</option><option value="15">15 seconds</option><option value="30">30 seconds</option><option value="60">60 seconds</option></select></label>
+<label>Media<select id="media"><option>My footage if supplied</option><option>Original generated assets if free</option><option>Demo plates</option></select></label>
+<label>Intensity <output id="amount"></output><input type="range" id="intensity" value="80" min="0" max="100"></label>
+<label>Accent<input id="accent" type="color" value="#e9ff32"></label>
+<label class="wide">Direction<textarea id="notes" rows="2" placeholder="Keep the verse clean. Break the image on the first word of the hook."></textarea></label>
 </form>
-<button class="primary" id="copy">Copy production prompt</button>
-<details id="show"><summary>Read full prompt</summary><textarea id="prompt" readonly aria-label="Production prompt"></textarea></details>
-<p class="tools">Attach your song with this prompt in a new cloud session. Requires Python 3.12, NumPy, Pillow and FFmpeg.</p></div>
-</div></dialog>
-<div role="status" id="status" hidden></div>
+<details><summary>Read full production prompt</summary><textarea readonly id="prompt" aria-label="Production prompt" rows="10"></textarea></details>
+<p>Copy this into a cloud session with Python and FFmpeg. Attach your song and optional SRT or lyrics. Untimed words need review. A free notebook is linked below.</p>
+<div class="actions"><button id="copy" class="lime">Copy prompt</button><button id="more">Pick more</button><span id="status" role="status"></span></div>
+<div class="resources"></div></dialog>
 </body></html>

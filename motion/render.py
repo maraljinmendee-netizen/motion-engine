@@ -4,7 +4,7 @@ import json, math, os, subprocess, tempfile, time
 from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageChops
-from . import audio
+from . import audio, filters, typekit, composite
 from .visuals import RENDERERS, grid, font, im, noise
 
 
@@ -168,12 +168,29 @@ class VideoReader:
             "pipe:1",
         ]
         self.size = (w, h)
+        self.buffer = {}
+        self.remap = bool(c.get("time_map"))
+        self.offset = c.get("source_start", 0)
+        self.fps = fps
+        self.limit = max(2, min(36, 48_000_000 // (w * h * 3)))
         self.proc = None
         self.index = -1
         self.image = None
         self.done = False
 
     def get(self, n):
+        if n in self.buffer:
+            return self.buffer[n]
+        if self.remap and (
+            n < self.index or (n > self.index + 2 * self.fps and not self.done)
+        ):
+            self.close()
+            first = max(0, n - self.limit + 1)
+            self.cmd[self.cmd.index("-ss") + 1] = str(self.offset + first / self.fps)
+            self.done = False
+            self.index = first - 1
+            self.buffer.clear()
+            self.image = None
         if self.done:
             return self.image
         if self.proc is None:
@@ -188,6 +205,10 @@ class VideoReader:
                 break
             self.index += 1
             self.image = Image.frombytes("RGB", self.size, raw)
+            if self.remap:
+                self.buffer[self.index] = self.image
+                if len(self.buffer) > self.limit:
+                    self.buffer.pop(next(iter(self.buffer)))
         return self.image
 
     def close(self):
@@ -201,6 +222,7 @@ class VideoReader:
 
 def prepare(p, root, temp):
     cache = {}
+    stills = {}
     for i, c in enumerate(p["clips"]):
         kind = c.get("kind", "visual")
         if kind == "video":
@@ -208,6 +230,9 @@ def prepare(p, root, temp):
                 c, root / c["source"], p["width"], p["height"], p["fps"]
             )
         elif kind == "image":
+            if c["source"] in stills:
+                cache[i] = stills[c["source"]]
+                continue
             img = Image.open(root / c["source"]).convert("RGBA")
             w, h = p["width"], p["height"]
             scale = max(w / img.width, h / img.height)
@@ -217,21 +242,46 @@ def prepare(p, root, temp):
             )
             x = (img.width - w) // 2
             y = (img.height - h) // 2
-            cache[i] = img.crop((x, y, x + w, y + h))
-        elif kind == "text":
+            cache[i] = stills[c["source"]] = img.crop((x, y, x + w, y + h))
+        elif kind == "group":
+            sub = dict(
+                width=p["width"],
+                height=p["height"],
+                fps=p["fps"],
+                clips=c["children"],
+                background=(0, 0, 0, 0),
+                stacks=p.get("stacks", {}),
+            )
+            cache[i] = (sub, prepare(sub, root, temp))
+        elif kind == "text" and "typography" not in c:
             cache[i] = text_img(p["width"], p["height"], c)
     return cache
 
 
-def frame(p, t, analysis, cache):
+def close_cache(cache):
+    for item in cache.values():
+        if isinstance(item, VideoReader):
+            item.close()
+        if isinstance(item, tuple):
+            close_cache(item[1])
+
+
+def frame(p, t, analysis, cache, master_time=None, group=False):
     w, h = p["width"], p["height"]
     result = Image.new("RGBA", (w, h), p.get("background", "#08090e"))
-    f = audio.at(analysis, t)
+    f = audio.at(analysis, t if master_time is None else master_time)
     for i, c in sorted(
         enumerate(p["clips"]), key=lambda item: (item[1].get("layer", 0), item[0])
     ):
-        if t >= c["end"] and isinstance(cache.get(i), VideoReader):
-            cache[i].close()
+        if t >= c["end"] and cache.get(("ended", i)) is None:
+            item = cache.pop(i, None)
+            if isinstance(item, VideoReader):
+                item.close()
+            if isinstance(item, tuple):
+                close_cache(item[1])
+            for j in range(len(composite.effect_stack(p, c))):
+                cache.pop((i, j), None)
+            cache["ended", i] = True
         if not c["start"] <= t < c["end"]:
             continue
         local = t - c["start"]
@@ -258,14 +308,56 @@ def frame(p, t, analysis, cache):
                 ) % 256
                 img = Image.fromarray(arr, "HSV").convert("RGB")
         elif kind == "video":
-            img = cache[i].get(int(local * p["fps"] + 1e-6))
+            sample = composite.value_at(c.get("time_map"), local, local)
+            img = cache[i].get(int(sample * p["fps"] + 1e-6))
+        elif kind == "text" and "typography" in c:
+            img = typekit.draw_type(w, h, c, local, f)
+        elif kind == "adjustment":
+            img = result.copy()
+        elif kind == "group":
+            sub, nested = cache[i]
+            img = frame(
+                sub,
+                local,
+                analysis,
+                nested,
+                t if master_time is None else master_time,
+                True,
+            )
         else:
             img = cache[i].copy()
         img = camera_transform(
             img.convert("RGBA"), camera_at(c.get("camera", []), local)
         )
-        for e in c.get("effects", []):
-            img = apply_effect(img, e, local, f, c.get("seed", 42))
+        for j, e in enumerate(composite.effect_stack(p, c)):
+            if not e.get("start", 0) <= local < e.get("end", c["end"] - c["start"]):
+                continue
+            name = e["type"]
+            modern = (
+                name in filters.FX or name in filters.MOTION or name in filters.LOOKS
+            )
+            amount = composite.value_at(
+                e.get("curve"), local, e.get("amount", 0.75 if modern else 0.3)
+            )
+            amount *= 1 - e.get("beat", 0) * (1 - f["beat"])
+            if amount <= 0:
+                continue
+            if modern:
+                state = cache.setdefault((i, j), {})
+                img = filters.process(
+                    img,
+                    name,
+                    local,
+                    amount,
+                    c.get("seed", 42),
+                    state,
+                    int(t * p["fps"] + 1e-6),
+                    f["beat"],
+                )
+            else:
+                img = apply_effect(
+                    img, dict(e, amount=amount), local, f, c.get("seed", 42)
+                )
         alpha = c.get("opacity", 1.0)
         if c.get("fade_in"):
             alpha *= min(1, local / c["fade_in"])
@@ -290,11 +382,12 @@ def frame(p, t, analysis, cache):
                         (w / 2 - r, h / 2 - r, w / 2 + r, h / 2 + r), fill=255
                     )
             matte = ImageChops.multiply(
-                matte, cut.filter(ImageFilter.GaussianBlur(max(1, h / 450)))
+                matte,
+                cut.filter(ImageFilter.GaussianBlur(c.get("feather", 1 / 450) * h)),
             )
         img.putalpha(matte.point(lambda x: int(x * alpha)))
-        result = Image.alpha_composite(result, img)
-    return result.convert("RGB")
+        result = composite.composite(result, img, c, local)
+    return result if group else result.convert("RGB")
 
 
 def render(p, root, out, crf=18, progress=True):
@@ -364,9 +457,7 @@ def render(p, root, out, crf=18, progress=True):
             proc.wait()
             raise
         finally:
-            for item in cache.values():
-                if isinstance(item, VideoReader):
-                    item.close()
+            close_cache(cache)
         final = out.with_name(out.stem + ".partial.mp4")
         if p.get("audio_tracks"):
             from .edit import mix

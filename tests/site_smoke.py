@@ -37,7 +37,7 @@ with sync_playwright() as pw:
     p = context.new_page()
     errors = []
     p.on("pageerror", lambda e: errors.append(str(e)))
-    p.goto(url)
+    p.goto(url + "visuals.html")
     p.set_default_timeout(5000)
     assert p.locator(".study").count() == 12
     p.screenshot(path=str(root / "work/site-desktop.png"))
@@ -86,7 +86,7 @@ with sync_playwright() as pw:
     p.locator("#master").click()
     assert (
         p.evaluate("navigator.clipboard.readText()").strip()
-        == (root / "START_HERE.txt").read_text().strip()
+        == (root / "prompts/visual-master.txt").read_text().strip()
     )
     p.set_viewport_size({"width": 375, "height": 812})
     p.reload()

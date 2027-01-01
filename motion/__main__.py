@@ -6,7 +6,7 @@ from .presets import STYLES
 
 def write(path, data):
     Path(path).parent.mkdir(parents=True, exist_ok=True)
-    Path(path).write_text(json.dumps(data, indent=2) + "\n")
+    Path(path).write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
 
 
 def main():
@@ -17,6 +17,24 @@ def main():
     sub = a.add_subparsers(dest="cmd", required=True)
     sub.add_parser("doctor")
     sub.add_parser("styles")
+    sub.add_parser("catalog")
+    p = sub.add_parser("edit")
+    p.add_argument("--audio", required=True)
+    p.add_argument("--media", action="append", default=[])
+    p.add_argument("--recipe", required=True)
+    group = p.add_mutually_exclusive_group()
+    group.add_argument("--srt")
+    group.add_argument("--lyrics")
+    p.add_argument("-o", "--out", required=True)
+    p = sub.add_parser("export-srt")
+    p.add_argument("project")
+    p.add_argument("-o", "--out", required=True)
+    p = sub.add_parser("track")
+    p.add_argument("video")
+    p.add_argument("--x", type=float, required=True)
+    p.add_argument("--y", type=float, required=True)
+    p.add_argument("--seconds", type=float, default=4)
+    p.add_argument("-o", "--out", required=True)
     p = sub.add_parser("analyze")
     p.add_argument("audio")
     p.add_argument("-o", "--out", required=True)
@@ -76,7 +94,50 @@ def main():
         }
         print(json.dumps(d, indent=2))
         return 0 if d["ffmpeg"] and d["ffprobe"] else 1
-    if q.cmd == "styles":
+    from . import director, filters, typekit, composite
+
+    if q.cmd == "edit":
+        data = director.build(
+            q.audio,
+            q.media,
+            json.loads(Path(q.recipe).read_text()),
+            Path(q.out).resolve().parent,
+            q.srt,
+            q.lyrics,
+        )
+        write(q.out, data)
+        print(
+            json.dumps(
+                dict(
+                    clips=len(data["clips"]),
+                    seconds=data["duration"],
+                    timing=data["timing"],
+                    media="provided" if q.media else "demo plates",
+                )
+            )
+        )
+    elif q.cmd == "track":
+        write(q.out, composite.track(q.video, q.x, q.y, q.seconds))
+    elif q.cmd == "export-srt":
+        out = Path(q.out)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(director.export(project.read(q.project)[0]), encoding="utf8")
+    elif q.cmd == "catalog":
+        print(
+            json.dumps(
+                dict(
+                    templates=director.TEMPLATES,
+                    effects=filters.FX,
+                    typography=typekit.STYLES,
+                    transitions=filters.CUTS,
+                    grades=filters.LOOKS,
+                    motion={**filters.MOTION, **filters.TIME},
+                ),
+                ensure_ascii=False,
+                indent=2,
+            )
+        )
+    elif q.cmd == "styles":
         print(json.dumps(STYLES, indent=2))
     elif q.cmd == "analyze":
         d = audio.write_analysis(q.audio, q.out, q.offset, q.seconds)

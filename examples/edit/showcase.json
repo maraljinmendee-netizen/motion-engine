@@ -1,0 +1,234 @@
+{
+  "width": 640,
+  "height": 360,
+  "fps": 24,
+  "duration": 48,
+  "clips": [
+    {
+      "kind": "video",
+      "start": 0.0,
+      "end": 1.5,
+      "source": "../../site/edit/glitch-type.mp4",
+      "source_start": 0.25
+    },
+    {
+      "kind": "video",
+      "start": 1.5,
+      "end": 3.0,
+      "source": "../../site/edit/tear.mp4",
+      "source_start": 0.84
+    },
+    {
+      "kind": "video",
+      "start": 3.0,
+      "end": 4.5,
+      "source": "../../site/edit/impact.mp4",
+      "source_start": 2.25
+    },
+    {
+      "kind": "video",
+      "start": 4.5,
+      "end": 6.0,
+      "source": "../../site/edit/rgb-split.mp4",
+      "source_start": 0.84
+    },
+    {
+      "kind": "video",
+      "start": 6.0,
+      "end": 7.5,
+      "source": "../../site/edit/marker.mp4",
+      "source_start": 0.25
+    },
+    {
+      "kind": "video",
+      "start": 7.5,
+      "end": 9.0,
+      "source": "../../site/edit/shred.mp4",
+      "source_start": 0.84
+    },
+    {
+      "kind": "video",
+      "start": 9.0,
+      "end": 10.5,
+      "source": "../../site/edit/paste-up.mp4",
+      "source_start": 2.25
+    },
+    {
+      "kind": "video",
+      "start": 10.5,
+      "end": 12.0,
+      "source": "../../site/edit/half-tone.mp4",
+      "source_start": 0.84
+    },
+    {
+      "kind": "video",
+      "start": 12.0,
+      "end": 13.5,
+      "source": "../../site/edit/chrome.mp4",
+      "source_start": 0.25
+    },
+    {
+      "kind": "video",
+      "start": 13.5,
+      "end": 15.0,
+      "source": "../../site/edit/feedback.mp4",
+      "source_start": 0.84
+    },
+    {
+      "kind": "video",
+      "start": 15.0,
+      "end": 16.5,
+      "source": "../../site/edit/bulletin.mp4",
+      "source_start": 2.25
+    },
+    {
+      "kind": "video",
+      "start": 16.5,
+      "end": 18.0,
+      "source": "../../site/edit/stutter.mp4",
+      "source_start": 0.84
+    },
+    {
+      "kind": "video",
+      "start": 18.0,
+      "end": 19.5,
+      "source": "../../site/edit/split-type.mp4",
+      "source_start": 0.25
+    },
+    {
+      "kind": "video",
+      "start": 19.5,
+      "end": 21.0,
+      "source": "../../site/edit/tape-cut.mp4",
+      "source_start": 0.84
+    },
+    {
+      "kind": "video",
+      "start": 21.0,
+      "end": 22.5,
+      "source": "../../site/edit/decode.mp4",
+      "source_start": 2.25
+    },
+    {
+      "kind": "video",
+      "start": 22.5,
+      "end": 24.0,
+      "source": "../../site/edit/whip-cut.mp4",
+      "source_start": 0.84
+    },
+    {
+      "kind": "video",
+      "start": 24.0,
+      "end": 25.5,
+      "source": "../../site/edit/headliner.mp4",
+      "source_start": 0.25
+    },
+    {
+      "kind": "video",
+      "start": 25.5,
+      "end": 27.0,
+      "source": "../../site/edit/leak.mp4",
+      "source_start": 0.84
+    },
+    {
+      "kind": "video",
+      "start": 27.0,
+      "end": 28.5,
+      "source": "../../site/edit/afterglow.mp4",
+      "source_start": 2.25
+    },
+    {
+      "kind": "video",
+      "start": 28.5,
+      "end": 30.0,
+      "source": "../../site/edit/ramp.mp4",
+      "source_start": 0.84
+    },
+    {
+      "kind": "video",
+      "start": 30.0,
+      "end": 31.5,
+      "source": "../../site/edit/extrude.mp4",
+      "source_start": 0.25
+    },
+    {
+      "kind": "video",
+      "start": 31.5,
+      "end": 33.0,
+      "source": "../../site/edit/blocks.mp4",
+      "source_start": 0.84
+    },
+    {
+      "kind": "video",
+      "start": 33.0,
+      "end": 34.5,
+      "source": "../../site/edit/echo-type.mp4",
+      "source_start": 2.25
+    },
+    {
+      "kind": "video",
+      "start": 34.5,
+      "end": 36.0,
+      "source": "../../site/edit/glitch-cut.mp4",
+      "source_start": 0.84
+    },
+    {
+      "kind": "video",
+      "start": 36.0,
+      "end": 37.5,
+      "source": "../../site/edit/tracker.mp4",
+      "source_start": 0.25
+    },
+    {
+      "kind": "video",
+      "start": 37.5,
+      "end": 39.0,
+      "source": "../../site/edit/luma.mp4",
+      "source_start": 0.84
+    },
+    {
+      "kind": "video",
+      "start": 39.0,
+      "end": 40.5,
+      "source": "../../site/edit/cue-card.mp4",
+      "source_start": 2.25
+    },
+    {
+      "kind": "video",
+      "start": 40.5,
+      "end": 42.0,
+      "source": "../../site/edit/double.mp4",
+      "source_start": 0.84
+    },
+    {
+      "kind": "video",
+      "start": 42.0,
+      "end": 43.5,
+      "source": "../../site/edit/subtitle.mp4",
+      "source_start": 0.25
+    },
+    {
+      "kind": "video",
+      "start": 43.5,
+      "end": 45.0,
+      "source": "../../site/edit/gate.mp4",
+      "source_start": 0.84
+    },
+    {
+      "kind": "video",
+      "start": 45.0,
+      "end": 46.5,
+      "source": "../../site/edit/karaoke.mp4",
+      "source_start": 2.25
+    },
+    {
+      "kind": "video",
+      "start": 46.5,
+      "end": 48.0,
+      "source": "../../site/edit/terminal.mp4",
+      "source_start": 2.25
+    }
+  ],
+  "audio": "source/nightshift.m4a",
+  "audio_offset": 24
+}

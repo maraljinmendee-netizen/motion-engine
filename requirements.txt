@@ -1,2 +1,4 @@
 numpy==2.3.5
 Pillow==13.0.0
+opencv-python-headless==4.13.0.92
+fonttools==4.61.1

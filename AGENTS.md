@@ -1,3 +1,6 @@
+# MOTION EDIT 0.3
+For footage, captions and lyric videos, start with docs/EDIT.md, the structured recipe in the copied brief and the edit command. The plan command is for optional procedural studies. Apply direction, language and story judgment when revising the generated timeline. Use short instrumentals or licensed inputs for tests. Do not claim a transcript without listening and checking it.
+
 # Instructions for any AI operating MOTION
 - Read README, docs/ENGINE, docs/RESEARCH, and the user's requested style prompt. Neither this chat nor account memory is required.
 - Verify cloud execution and tool availability. Never claim a command ran without output. Never use the user's laptop for heavy processing. Never pay without direct approval.

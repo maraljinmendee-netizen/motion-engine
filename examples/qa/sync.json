@@ -1,0 +1,17 @@
+{
+  "audio": [
+    {
+      "file": "work/night-shift.mp4",
+      "samples": 2646000,
+      "corr": 0.999607
+    },
+    {
+      "file": "site/edit/night-shift.mp4",
+      "samples": 2646000,
+      "corr": 0.997681
+    }
+  ],
+  "base_shots": 62,
+  "max_grid_error_ms": 16.6667,
+  "text_cues": 25
+}

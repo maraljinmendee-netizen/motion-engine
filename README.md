@@ -1,8 +1,20 @@
-# MOTION Engine 0.2
+# MOTION EDIT 0.3
 
-[Watch the visual library](https://maraljinmendee-netizen.github.io/motion-engine/site/) · [Master production prompt](START_HERE.txt) · [Source ZIP](https://github.com/maraljinmendee-netizen/motion-engine/archive/refs/heads/main.zip) · [Free-runtime notebook](MOTION.ipynb)
+[Open the editing library](https://maraljinmendee-netizen.github.io/motion-engine/site/) · [Copy the master brief](START_HERE.txt) · [Install and edit](docs/EDIT.md) · [Download ZIP](https://github.com/maraljinmendee-netizen/motion-engine/archive/refs/heads/main.zip) · [Cloud notebook](https://colab.research.google.com/github/maraljinmendee-netizen/motion-engine/blob/main/MOTION.ipynb)
 
-MOTION is a CPU video renderer and editable JSON timeline for AI-directed music videos. A person or a tool-enabled agent directs the edit. The engine analyzes a local song, generates an initial shot list and renders the resulting project. It has no hosted inference server, account requirement, paid API or embedded language model.
+[![Night Shift — bilingual music video](examples/edit/source/still0.jpg)](https://maraljinmendee-netizen.github.io/motion-engine/site/edit/night-shift.mp4)
+
+**Night Shift / Үүр цайтал** · 2 minutes · [Play film](https://maraljinmendee-netizen.github.io/motion-engine/site/edit/night-shift.mp4) · [Watch 48-second reel](https://maraljinmendee-netizen.github.io/motion-engine/site/edit/showcase.mp4) · [Edit timeline](examples/edit/night-shift.json) · [Media credits](examples/edit/PROVENANCE.md)
+
+Choose a cut in the gallery, mix treatments and select **Build prompt → Copy prompt**. Give a cloud-capable agent the prompt and an authorized song. Supply performance clips, stills and timed lyrics for personal results. With only a song, the default proof uses the included fictional artist. A connected GitHub account is unnecessary for a public download. Keep your media in a private runtime.
+
+This interim release includes 20 editing templates, 40 image effects, 28 bilingual type styles, 20 transitions, 25 grades and 15 velocity or camera treatments. All have playable examples. The CPU editor can layer them independently. Its JSON is the editable source of truth. The site assembles briefs and performs no uploads or rendering. An agent directs the cut. No hosted AI model, speech service or paid runtime is required by the renderer.
+
+Start with [the 12-second edit](docs/EDIT.md), [20 template briefs](prompts/edit), [verification](docs/EDIT-QA.md) or [research and licenses](docs/RESEARCH.md).
+
+## Optional procedural visuals
+
+The [original twelve studies](https://maraljinmendee-netizen.github.io/motion-engine/site/visuals.html) and the earlier workflow remain available below.
 
 [![A train crossing a bridge at sunset](site/previews/departure.jpg)](https://maraljinmendee-netizen.github.io/motion-engine/site/previews/departure.mp4)
 

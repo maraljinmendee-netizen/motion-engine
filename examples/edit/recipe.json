@@ -1,0 +1,15 @@
+{
+  "template": "ub-rap",
+  "effects": ["tear","rgb-split","blocks"],
+  "typography": ["glitch-type","marker","impact"],
+  "motion": ["shock","ramp"],
+  "grades": ["steel"],
+  "transitions": ["glitch-cut","shred"],
+  "language": "both",
+  "width": 1280,
+  "height": 720,
+  "duration": 12,
+  "fps": 24,
+  "intensity": 0.82,
+  "seed": 57
+}

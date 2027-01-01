@@ -1,0 +1,28 @@
+test_cuts (test_edit.Editing.test_cuts) ... ok
+test_edit_and_roundtrip (test_edit.Editing.test_edit_and_roundtrip) ... ok
+test_fonts (test_edit.Editing.test_fonts) ... ok
+test_nested (test_edit.Editing.test_nested) ... ok
+test_operators (test_edit.Editing.test_operators) ... ok
+test_recipe (test_edit.Editing.test_recipe) ... ok
+test_temporal (test_edit.Editing.test_temporal) ... ok
+test_text_bounds (test_edit.Editing.test_text_bounds) ... ok
+test_tracking (test_edit.Editing.test_tracking) ... ok
+test_word_times (test_edit.Editing.test_word_times) ... ok
+test_all_styles_seed_repeat_motion (test_engine.EngineTests.test_all_styles_seed_repeat_motion) ... ok
+test_camera (test_engine.EngineTests.test_camera) ... ok
+test_click_tempo (test_engine.EngineTests.test_click_tempo) ... ok
+test_end_to_end_composite_import_audio (test_engine.EngineTests.test_end_to_end_composite_import_audio) ... ok
+test_plan_and_validation (test_engine.EngineTests.test_plan_and_validation) ... ok
+test_portrait_presets (test_engine.EngineTests.test_portrait_presets) ... ok
+test_silent_audio (test_engine.EngineTests.test_silent_audio) ... ok
+test_envelope_and_section_coverage (test_production.Production.test_envelope_and_section_coverage) ... ok
+test_keyframe_curves_and_invalid (test_production.Production.test_keyframe_curves_and_invalid) ... ok
+test_mix_relocate_mask_and_blur (test_production.Production.test_mix_relocate_mask_and_blur) ... ok
+test_pacing_and_multiple_styles (test_production.Production.test_pacing_and_multiple_styles) ... ok
+test_square_presets (test_production.Production.test_square_presets) ... ok
+test_subtitle_trim_safe_area (test_production.Production.test_subtitle_trim_safe_area) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 12.184s
+
+OK
